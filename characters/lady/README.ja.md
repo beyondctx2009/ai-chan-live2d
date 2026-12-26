@@ -6,7 +6,7 @@
 
 ![Claudeちゃん · お嬢様 アニメーションプレビュー](../../docs/media/lady.webp)
 
-[デモ動画](../../docs/media/lady.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#lady) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
+[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/lady.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#lady) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
 
 ## 外見
 
@@ -32,7 +32,7 @@
 
 成人女性。やや高めで、銀の鈴のように澄んだ上品な声。息づかいは安定し、発音は正確でゆったり。知的で礼儀正しく、ときどき照れがのぞく。
 
-[音声サンプル](../../docs/audio/lady/reference.mp3)
+[音声サンプル](https://beyondctx2009.github.io/ai-chan-live2d/audio/lady/reference.mp3)
 
 ## 代表的なセリフ
 

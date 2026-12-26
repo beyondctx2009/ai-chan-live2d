@@ -6,7 +6,7 @@
 
 ![GPT 娘 · 白龍 動態預覽](../../docs/media/dragon.webp)
 
-[示範影片](../../docs/media/dragon.mp4) · [試聽](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-TW#dragon) · [下載模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
+[示範影片](https://beyondctx2009.github.io/ai-chan-live2d/media/dragon.mp4) · [試聽](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-TW#dragon) · [下載模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
 
 ## 外觀
 
@@ -32,7 +32,7 @@
 
 成年女性，二十七八歲，中低音，嗓音溫暖醇厚，帶一點磁性，咬字清楚，語速從容。語氣自信可靠，像經驗豐富的大姐姐，尾音帶著笑意。日系動畫配音風格，錄音乾淨。
 
-[聲音樣本](../../docs/audio/dragon/reference.mp3)
+[聲音樣本](https://beyondctx2009.github.io/ai-chan-live2d/audio/dragon/reference.mp3)
 
 ## 代表台詞
 

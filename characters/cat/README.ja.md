@@ -6,7 +6,7 @@
 
 ![Geminiちゃん · 星ねこ アニメーションプレビュー](../../docs/media/cat.webp)
 
-[デモ動画](../../docs/media/cat.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#cat) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
+[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/cat.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#cat) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
 
 ## 外見
 
@@ -32,7 +32,7 @@
 
 若い成人女性。明るく澄んだ高めの声で、抑揚が大きく、やや早口。元気いっぱいでよく笑い、子猫のようにいたずらっぽい。
 
-[音声サンプル](../../docs/audio/cat/reference.mp3)
+[音声サンプル](https://beyondctx2009.github.io/ai-chan-live2d/audio/cat/reference.mp3)
 
 ## 代表的なセリフ
 

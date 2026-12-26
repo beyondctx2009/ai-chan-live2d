@@ -6,7 +6,7 @@
 
 ![GPTちゃん · 白龍 アニメーションプレビュー](../../docs/media/dragon.webp)
 
-[デモ動画](../../docs/media/dragon.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#dragon) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
+[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/dragon.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#dragon) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
 
 ## 外見
 
@@ -32,7 +32,7 @@
 
 成人女性。やや低めで温かく厚みのある声。はっきり落ち着いた話し方で、語尾に笑みがにじむ。
 
-[音声サンプル](../../docs/audio/dragon/reference.mp3)
+[音声サンプル](https://beyondctx2009.github.io/ai-chan-live2d/audio/dragon/reference.mp3)
 
 ## 代表的なセリフ
 

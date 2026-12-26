@@ -6,7 +6,7 @@
 
 ![Claude 娘 · 大小姐 動態預覽](../../docs/media/lady.webp)
 
-[示範影片](../../docs/media/lady.mp4) · [試聽](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-TW#lady) · [下載模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
+[示範影片](https://beyondctx2009.github.io/ai-chan-live2d/media/lady.mp4) · [試聽](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-TW#lady) · [下載模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
 
 ## 外觀
 
@@ -32,7 +32,7 @@
 
 成年女性，二十五歲左右，音調偏高，音色清亮通透、優雅，像銀鈴一樣乾淨，氣息平穩，咬字精準，語速舒緩。語氣知性、克制有禮，像教養良好的大小姐，偶爾流露一點害羞。日系動畫配音風格，錄音乾淨。
 
-[聲音樣本](../../docs/audio/lady/reference.mp3)
+[聲音樣本](https://beyondctx2009.github.io/ai-chan-live2d/audio/lady/reference.mp3)
 
 ## 代表台詞
 

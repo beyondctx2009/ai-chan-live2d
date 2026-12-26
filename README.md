@@ -10,13 +10,13 @@
 | :---: | :---: |
 | [![GPT 娘 · 白龙 动态预览](docs/media/dragon.webp)](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#dragon) | [![DeepSeek 娘 · 鲸鱼女仆 动态预览](docs/media/whale.webp)](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#whale) |
 | 什么都懂一点的白龙大姐姐，会稳稳地接住你。 | 嘴硬心软的鲸鱼女仆，白饭是最重要的能源。 |
-| [人设](characters/dragon/README.md) · [演示视频](docs/media/dragon.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#dragon) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip) | [人设](characters/whale/README.md) · [演示视频](docs/media/whale.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#whale) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip) |
+| [人设](characters/dragon/README.md) · [演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/dragon.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#dragon) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip) | [人设](characters/whale/README.md) · [演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/whale.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#whale) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip) |
 
 | **Gemini 娘 · 星星猫** | **Claude 娘 · 大小姐** |
 | :---: | :---: |
 | [![Gemini 娘 · 星星猫 动态预览](docs/media/cat.webp)](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#cat) | [![Claude 娘 · 大小姐 动态预览](docs/media/lady.webp)](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#lady) |
 | 元气满满的异色瞳星星猫，夸起人来毫不手软。 | 抱着书的大小姐，彬彬有礼，偶尔失态。 |
-| [人设](characters/cat/README.md) · [演示视频](docs/media/cat.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#cat) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip) | [人设](characters/lady/README.md) · [演示视频](docs/media/lady.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#lady) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip) |
+| [人设](characters/cat/README.md) · [演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/cat.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#cat) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip) | [人设](characters/lady/README.md) · [演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/lady.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#lady) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip) |
 
 ## 里面有什么
 

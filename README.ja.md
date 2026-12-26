@@ -10,13 +10,13 @@
 | :---: | :---: |
 | [![GPTちゃん · 白龍 アニメーションプレビュー](docs/media/dragon.webp)](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#dragon) | [![DeepSeekちゃん · クジラメイド アニメーションプレビュー](docs/media/whale.webp)](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#whale) |
 | 何でも少しずつ知っている白龍のお姉さん。いつでもしっかり受け止めてくれる。 | 口は強気、心はやさしいクジラのメイド。動力源は白いごはん。 |
-| [キャラ設定](characters/dragon/README.ja.md) · [デモ動画](docs/media/dragon.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#dragon) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip) | [キャラ設定](characters/whale/README.ja.md) · [デモ動画](docs/media/whale.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#whale) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip) |
+| [キャラ設定](characters/dragon/README.ja.md) · [デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/dragon.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#dragon) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip) | [キャラ設定](characters/whale/README.ja.md) · [デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/whale.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#whale) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip) |
 
 | **Geminiちゃん · 星ねこ** | **Claudeちゃん · お嬢様** |
 | :---: | :---: |
 | [![Geminiちゃん · 星ねこ アニメーションプレビュー](docs/media/cat.webp)](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#cat) | [![Claudeちゃん · お嬢様 アニメーションプレビュー](docs/media/lady.webp)](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#lady) |
 | 左右で瞳の色が違う元気いっぱいの星ねこ。褒めるときは全力。 | 本を抱えたお嬢様。礼儀正しいけれど、たまに素が出る。 |
-| [キャラ設定](characters/cat/README.ja.md) · [デモ動画](docs/media/cat.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#cat) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip) | [キャラ設定](characters/lady/README.ja.md) · [デモ動画](docs/media/lady.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#lady) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip) |
+| [キャラ設定](characters/cat/README.ja.md) · [デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/cat.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#cat) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip) | [キャラ設定](characters/lady/README.ja.md) · [デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/lady.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#lady) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip) |
 
 ## 収録内容
 

@@ -6,7 +6,7 @@
 
 ![Claude-chan · The Lady animated preview](../../docs/media/lady.webp)
 
-[Demo film](../../docs/media/lady.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#lady) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
+[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/lady.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#lady) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
 
 ## Looks
 
@@ -32,7 +32,7 @@ Likes black tea, long novels, and taking the time to finish a thought. Dislikes 
 
 Adult woman, fairly high, clear and elegant like a silver bell. Steady breath, precise and unhurried. Composed and polite, with a hint of shyness.
 
-[Voice sample](../../docs/audio/lady/reference.mp3)
+[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/lady/reference.mp3)
 
 ## Signature lines
 

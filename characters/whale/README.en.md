@@ -6,7 +6,7 @@
 
 ![DeepSeek-chan · Whale Maid animated preview](../../docs/media/whale.webp)
 
-[Demo film](../../docs/media/whale.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#whale) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip)
+[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/whale.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#whale) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip)
 
 ## Looks
 
@@ -32,7 +32,7 @@ Likes white rice, sleep and the deep sea. Dislikes staying up late, busy servers
 
 Young adult woman, sweet and soft, fairly high but not shrill, a little lazy and nasal, slightly slow. Prickly in tone, gentle underneath.
 
-[Voice sample](../../docs/audio/whale/reference.mp3)
+[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/whale/reference.mp3)
 
 ## Signature lines
 
