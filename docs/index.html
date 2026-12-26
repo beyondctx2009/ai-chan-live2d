@@ -19,6 +19,8 @@ a{color:var(--go,inherit);text-underline-offset:3px}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0;text-align:inherit}
 :focus-visible{outline:3px solid var(--go,var(--ink));outline-offset:2px;border-radius:6px}
 .langs{display:flex;flex-wrap:wrap;gap:4px}.langs button{padding:4px 10px;border-radius:6px;color:var(--dim);font-size:15px}.langs button[aria-pressed=true]{background:var(--card);color:var(--ink);font-weight:600}
+.opt{margin:6px 0 10px -10px}.row{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 18px}.row h3{margin-bottom:4px}
+.takes{display:flex;flex-wrap:wrap;gap:8px}.takes .say{width:auto;grid-template-columns:30px auto;background:var(--card);border-radius:10px;padding:7px 16px 7px 9px;gap:10px}
 /* choose a character */
 .pick{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
 .pick button{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:12px;border:2px solid transparent;padding:8px 14px 8px 8px;min-width:0;line-height:1.35}
@@ -50,34 +52,37 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:v
 <script>
 const $ = id => document.getElementById(id), el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n }
 const TEXT = {
-  'zh-CN': { moves: '动作台词', extra: '其他台词（只有声音）', hint: '在 VTube Studio 里按 Shift + Alt + 右边的字母，就会做动作并说这句话。', foot: '角色插画：ZipZipPipe。鲸鱼原型：上善无形的溟月。配音为 AI 合成语音（Qwen3-TTS）。同人作品，非商用，与 OpenAI、DeepSeek、Google、Anthropic 无关。', repo: 'GitHub 仓库与授权说明' },
-  'zh-TW': { moves: '動作台詞', extra: '其他台詞（只有聲音）', hint: '在 VTube Studio 裡按 Shift + Alt + 右邊的字母，就會做動作並說這句話。', foot: '角色插畫：ZipZipPipe。鯨魚原型：上善无形的溟月。配音為 AI 合成語音（Qwen3-TTS）。同人作品，非商用，與 OpenAI、DeepSeek、Google、Anthropic 無關。', repo: 'GitHub 倉庫與授權說明' },
-  en: { moves: 'Lines with a motion', extra: 'More lines (voice only)', hint: 'In VTube Studio, press Shift + Alt + the letter on the right to play the motion with its line. All voices are in Mandarin.', foot: 'Character illustrations by ZipZipPipe. The whale is based on 溟月 by 上善无形. Voices are AI-generated (Qwen3-TTS). Noncommercial fan work, not affiliated with OpenAI, DeepSeek, Google or Anthropic.', repo: 'GitHub repository and license' },
-  ja: { moves: 'モーションつきのセリフ', extra: 'その他のセリフ（音声のみ）', hint: 'VTube Studio で Shift + Alt + 右の文字を押すと、モーションとセリフを再生します。音声はすべて中国語です。', foot: 'キャラクターイラスト：ZipZipPipe。クジラの原型：上善无形「溟月」。ボイスは AI 合成音声（Qwen3-TTS）です。非商用の二次創作で、OpenAI、DeepSeek、Google、Anthropic とは関係ありません。', repo: 'GitHub リポジトリとライセンス' }
+  'zh-CN': { moves: '动作台词', extra: '其他台词（只有声音）', hint: '在 VTube Studio 里按 Shift + Alt + 右边的字母，就会做动作并说这句话。', speak: '配音语言', zh: '中文', en: '英文', ja: '日文', takes: '声音样本与备选', takesHint: '同一句台词，不同的声音。她的全部台词用的是“目前使用”。', now: '目前使用', spare: '备选', foot: '角色插画：ZipZipPipe。鲸鱼原型：上善无形的溟月。配音为 AI 合成语音（Qwen3-TTS）。同人作品，非商用，与 OpenAI、DeepSeek、Google、Anthropic 无关。', repo: 'GitHub 仓库与授权说明' },
+  'zh-TW': { moves: '動作台詞', extra: '其他台詞（只有聲音）', hint: '在 VTube Studio 裡按 Shift + Alt + 右邊的字母，就會做動作並說這句話。', speak: '配音語言', zh: '中文', en: '英文', ja: '日文', takes: '聲音樣本與備選', takesHint: '同一句台詞，不同的聲音。她的全部台詞用的是「目前使用」。', now: '目前使用', spare: '備選', foot: '角色插畫：ZipZipPipe。鯨魚原型：上善无形的溟月。配音為 AI 合成語音（Qwen3-TTS）。同人作品，非商用，與 OpenAI、DeepSeek、Google、Anthropic 無關。', repo: 'GitHub 倉庫與授權說明' },
+  en: { moves: 'Lines with a motion', extra: 'More lines (voice only)', hint: 'In VTube Studio, press Shift + Alt + the letter on the right to play the motion with its line.', speak: 'Voice language', zh: 'Chinese', en: 'English', ja: 'Japanese', takes: 'Voice sample and alternatives', takesHint: 'The same sentence in different voices. All her lines use the current one.', now: 'Current', spare: 'Alternative', foot: 'Character illustrations by ZipZipPipe. The whale is based on 溟月 by 上善无形. Voices are AI-generated (Qwen3-TTS). Noncommercial fan work, not affiliated with OpenAI, DeepSeek, Google or Anthropic.', repo: 'GitHub repository and license' },
+  ja: { moves: 'モーションつきのセリフ', extra: 'その他のセリフ（音声のみ）', hint: 'VTube Studio で Shift + Alt + 右の文字を押すと、モーションとセリフを再生します。', speak: 'ボイスの言語', zh: '中国語', en: '英語', ja: '日本語', takes: '音声サンプルと別案', takesHint: '同じセリフを違う声で収録したものです。全セリフには「採用中」の声を使っています。', now: '採用中', spare: '別案', foot: 'キャラクターイラスト：ZipZipPipe。クジラの原型：上善无形「溟月」。ボイスは AI 合成音声（Qwen3-TTS）です。非商用の二次創作で、OpenAI、DeepSeek、Google、Anthropic とは関係ありません。', repo: 'GitHub リポジトリとライセンス' }
 }
 const guess = () => { const l = (navigator.language || '').toLowerCase(); return l.startsWith('ja') ? 'ja' : /^zh-(tw|hk|mo|hant)/.test(l) ? 'zh-TW' : l.startsWith('zh') ? 'zh-CN' : 'en' }
 let lang = new URLSearchParams(location.search).get('lang'); if (!DATA.langs.includes(lang)) lang = guess()
-let girl, shown, playing; const sound = new Audio()
+let girl, shown, playing, voice = DATA.voice[lang]; const sound = new Audio()
 const stop = () => { sound.pause(); playing?.classList.remove('on'); playing = null }
 sound.onended = stop
-const play = (button, file) => { const same = button === playing; stop(); if (same) return; document.querySelector('video')?.pause(); playing = button; button.classList.add('on'); sound.src = `audio/${girl}/${file}.mp3`; sound.play().catch(stop) }
+const play = (button, file) => { const same = button === playing; stop(); if (same) return; document.querySelector('video')?.pause(); playing = button; button.classList.add('on'); sound.src = `audio/${girl}/${voice}/${file}.mp3`; sound.play().catch(stop) }
+const heard = () => DATA.voice[lang] === voice ? lang : voice === 'zh' ? 'zh-CN' : voice  // the text that goes with the chosen voices
 const say = (key, file, label, line, spoken) => {
   const b = el('button', { className: 'say', type: 'button' }, el('i'), el('b', { textContent: label }), el('span', { textContent: line }, ))
-  if (spoken && spoken !== line) b.children[2].append(el('small', { textContent: spoken, lang: 'zh-CN' }))
+  if (spoken && spoken !== line) b.children[2].append(el('small', { textContent: spoken, lang: heard() }))
   if (key) b.append(el('kbd', { textContent: key }))
   b.onclick = () => play(b, file); return el('li', {}, b)
 }
 function draw() {
   stop(); const want = location.hash.slice(1); girl = DATA.girls[want] ? want : 'gpt'
   const d = DATA.girls[girl], ui = DATA.ui[lang], t = TEXT[lang]; document.documentElement.lang = lang; document.title = `${d.name[lang]} | AI-chan Live2D`; $('title').textContent = ui.title
-  $('langs').replaceChildren(...DATA.langs.map(l => { const b = el('button', { type: 'button', textContent: DATA.ui[l].lname, lang: l }); b.setAttribute('aria-pressed', l === lang); b.onclick = () => { lang = l; history.replaceState(null, '', `?lang=${l}${location.hash}`); draw() }; return b }))
+  $('langs').replaceChildren(...DATA.langs.map(l => { const b = el('button', { type: 'button', textContent: DATA.ui[l].lname, lang: l }); b.setAttribute('aria-pressed', l === lang); b.onclick = () => { lang = l; voice = DATA.voice[l]; history.replaceState(null, '', `?lang=${l}${location.hash}`); draw() }; return b }))
   $('pick').replaceChildren(...Object.entries(DATA.girls).map(([g, x]) => { const [a, b] = x.name[lang].split(' · '), n = el('button', { type: 'button', className: 't' }, el('img', { src: `media/${g}-icon.webp`, alt: '' }), el('span', {}, el('b', { textContent: a }), el('span', { textContent: b }))); n.style.setProperty('--c', x.color); n.setAttribute('aria-pressed', g === girl); n.onclick = () => { location.hash = g }; return n }))
-  const old = document.querySelector('video'), film = old && shown === girl ? old : el('video', { controls: true, preload: 'metadata', playsInline: true, src: `media/${girl}.mp4#t=1` }); film.onplay = stop; shown = girl
+  const reel = `${girl}-${heard()}`, old = document.querySelector('video'), film = old && shown === reel ? old : el('video', { controls: true, preload: 'metadata', playsInline: true, src: `media/${reel}.mp4#t=1` }); film.onplay = stop; shown = reel
   const facts = el('dl'); for (const f of ['look', 'who', 'talk', 'like', 'meme', 'voice']) facts.append(el('dt', { textContent: ui.p[f] }), el('dd', { textContent: d[f][lang] }))
-  const spoken = k => /^zh/.test(lang) ? '' : d.lines['zh-CN'][k], list = ks => el('ul', {}, ...ks.map(k => say(DATA.key[k], `${String(DATA.keys.indexOf(k) + 1).padStart(2, '0')}_${k}`, DATA.label[lang][k], d.lines[lang][k], spoken(k))))
+  const spoken = k => heard() === lang ? '' : d.lines[heard()][k], list = ks => el('ul', {}, ...ks.map(k => say(DATA.key[k], `${String(DATA.keys.indexOf(k) + 1).padStart(2, '0')}_${k}`, DATA.label[lang][k], d.lines[lang][k], spoken(k))))
+  const speak = el('div', { className: 'langs opt' }, ...['zh', 'en', 'ja'].map(v => { const b = el('button', { type: 'button', textContent: t[v] }); b.setAttribute('aria-pressed', v === voice); b.onclick = () => { voice = v; draw(); document.querySelector('.opt [aria-pressed=true]').focus() }; return b })); speak.setAttribute('role', 'group'); speak.setAttribute('aria-label', t.speak)
+  const takes = el('div', { className: 'takes' }, ...Array.from({ length: d.spare + 1 }, (_, i) => { const b = el('button', { className: 'say', type: 'button' }, el('i'), el('b', { textContent: i ? `${t.spare} ${i}` : t.now })); b.onclick = () => play(b, i ? `spare${i}` : 'reference'); return b }))
   $('stage').style.setProperty('--c', d.color)
   $('stage').replaceChildren(el('div', { className: 'film' }, film, el('a', { className: 'get', href: d.zip, textContent: ui.links[3] })),
-    el('div', {}, el('h2', { textContent: d.name[lang] }), el('p', { className: 'tag', textContent: d.tag[lang] }), facts, el('h3', { textContent: t.moves }), el('p', { textContent: t.hint }), list(DATA.keys.filter(k => DATA.key[k])), el('h3', { textContent: t.extra }), list(DATA.keys.filter(k => !DATA.key[k]))))
+    el('div', {}, el('h2', { textContent: d.name[lang] }), el('p', { className: 'tag', textContent: d.tag[lang] }), facts, el('div', { className: 'row' }, el('h3', { textContent: t.speak }), speak), el('h3', { textContent: t.takes }), el('p', {}, t.takesHint, el('br'), el('span', { textContent: DATA.sample[girl][voice], lang: heard() })), takes, el('h3', { textContent: t.moves }), el('p', { textContent: t.hint }), list(DATA.keys.filter(k => DATA.key[k])), el('h3', { textContent: t.extra }), list(DATA.keys.filter(k => !DATA.key[k]))))
   $('foot').replaceChildren(t.foot, ' ', el('a', { href: 'https://github.com/beyondctx2009/ai-chan-live2d', textContent: t.repo }))
 }
 addEventListener('hashchange', draw); draw()

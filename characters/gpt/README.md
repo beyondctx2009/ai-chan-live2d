@@ -6,7 +6,7 @@
 
 ![GPT 娘 · 白龙 动态预览](../../docs/media/gpt.webp)
 
-[演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#gpt) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
+[演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt-zh-CN.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#gpt) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
 
 ## 外观
 
@@ -32,7 +32,7 @@
 
 成年女性，二十七八岁，中低音，嗓音温暖醇厚，带一点磁性，咬字清楚，语速从容。语气自信可靠，像经验丰富的大姐姐，尾音带着笑意。日系动画配音风格，录音干净。
 
-[声音样本](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/reference.mp3)
+[声音样本](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/zh/reference.mp3) · [备选 1](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/zh/spare1.mp3) · [备选 2](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/zh/spare2.mp3) · [备选 3](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/zh/spare3.mp3) · [备选 4](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/zh/spare4.mp3)
 
 ## 代表台词
 

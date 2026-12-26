@@ -6,7 +6,7 @@
 
 ![Claude-chan · The Lady animated preview](../../docs/media/claude.webp)
 
-[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/claude.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#claude) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
+[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/claude-en.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#claude) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
 
 ## Looks
 
@@ -32,11 +32,11 @@ Likes black tea, long novels, and taking the time to finish a thought. Dislikes 
 
 Adult woman, fairly high, clear and elegant like a silver bell. Steady breath, precise and unhurried. Composed and polite, with a hint of shyness.
 
-[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/reference.mp3)
+[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/en/reference.mp3) · [Alternative 1](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/en/spare1.mp3) · [Alternative 2](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/en/spare2.mp3) · [Alternative 3](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/en/spare3.mp3) · [Alternative 4](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/en/spare4.mp3) · [Alternative 5](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/en/spare5.mp3)
 
 ## Signature lines
 
-| Type | Line (translated) |
+| Type | Line |
 | --- | --- |
 | Self-introduction | How do you do, I’m Claude-chan. I prefer quiet reading to socialising. |
 | Signature line | You’re absolutely right. And I’m not just being polite. |

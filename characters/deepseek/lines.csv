@@ -4,7 +4,7 @@
 03_clap,B,拍手称赞,做得不错嘛，分你一口饭。,做得不錯嘛，分你一口飯。,"Not bad at all. Here, have a bite of my rice.",なかなかやるじゃん。ごはん一口、分けてあげる。
 04_please,P,合掌拜托,拜托嘛，再一碗白饭就好！,拜託嘛，再一碗白飯就好！,"Come on, just one more bowl of rice!",お願い、白いごはんをもう一杯だけ！
 05_heart,H,比爱心,这个给你。别误会，是刚好多出来的。,這個給你。別誤會，是剛好多出來的。,"This is for you. Don’t get the wrong idea, I just had one left over.",これ、あげる。勘違いしないで、たまたま余っただけ。
-06_laugh,L,大笑,噗，哈哈哈，你是认真的吗？,噗，哈哈哈，你是認真的嗎？,"Pfft, hahaha, are you serious?",ぷっ、あははは、それ本気で言ってるの？
+06_laugh,L,大笑,噗，哈哈哈，你是认真的吗？,噗，哈哈哈，你是認真的嗎？,"Hahaha, wait, are you serious?",ぷっ、あははは、それ本気で言ってるの？
 07_surprise,S,惊讶,欸？！我的饭呢？！,欸？！我的飯呢？！,Huh?! Where’s my rice?!,えっ？！ 私のごはんは？！
 08_cheer,U,欢呼,好耶！今天可以加菜了！,好耶！今天可以加菜了！,Yay! We get extra dishes today!,やった！ 今日はおかずが増える！
 09_fight,F,加油,加油啦，我会在旁边，边吃边帮你加油。,加油啦，我會在旁邊，邊吃邊幫你加油。,"Go for it. I’ll be right here, cheering you on while I eat.",がんばれ。隣で食べながら応援しててあげる。
@@ -20,10 +20,10 @@
 19_search,R,找东西,奇怪，我的蝴蝶结掉到哪里去了？,奇怪，我的蝴蝶結掉到哪裡去了？,"Strange, where did my bow go?",おかしいな、私のリボン、どこに落としたんだろう？
 20_sway,J,摇摆,啦啦啦，海水凉凉的，好舒服。,啦啦啦，海水涼涼的，好舒服。,"La la la, the sea is so cool and comfy.",ラララ、海の水がひんやりして気持ちいい。
 21_shy,Y,害羞,笨、笨蛋，不要一直盯着我看啦。,笨、笨蛋，不要一直盯著我看啦。,"S-silly, stop staring at me.",ば、ばか、そんなにじっと見ないでよ。
-22_sad,D,难过,呜……连你也不理我了吗？,嗚……連你也不理我了嗎？,Sniff… are you ignoring me too?,うう……あなたまで私を無視するの？
+22_sad,D,难过,呜……连你也不理我了吗？,嗚……連你也不理我了嗎？,Oh… are you ignoring me too?,うう……あなたまで私を無視するの？
 23_angry,A,生气,说谁胖啊！这叫做圆润！,說誰胖啊！這叫做圓潤！,Who are you calling fat?! This is called being well-rounded!,誰が太ってるって？！ これは「まるみがある」って言うの！
-24_sigh,X,叹气,唉……伺服器又在忙了。,唉……伺服器又在忙了。,Sigh… the servers are busy again.,はぁ……サーバーがまた混んでる。
-25_doze,Z,打瞌睡,呼……再让我深度睡眠五分钟……,呼……再讓我深度睡眠五分鐘……,Zzz… five more minutes of deep sleep…,すぅ……あと五分だけ、深く眠らせて……
+24_sigh,X,叹气,唉……伺服器又在忙了。,唉……伺服器又在忙了。,Ugh… the servers are busy again.,はぁ……サーバーがまた混んでる。
+25_doze,Z,打瞌睡,呼……再让我深度睡眠五分钟……,呼……再讓我深度睡眠五分鐘……,Mmm… five more minutes of deep sleep…,すぅ……あと五分だけ、深く眠らせて……
 26_sign,M,招牌台词,真当我是便宜货啊？好啦，只给你算便宜一点。,真當我是便宜貨啊？好啦，只給你算便宜一點。,"Do you really think I’m cheap? Fine, a discount, but only for you.",私のこと安物だと思ってる？ もう、あなただけ安くしてあげる。
 27_intro,,自我介绍,我是 DeepSeek 娘，大家都叫我大肥鱼。喂，不准笑！,我是 DeepSeek 娘，大家都叫我大肥魚。喂，不准笑！,"I’m DeepSeek-chan. Everyone calls me Big Fat Fish. Hey, no laughing!",DeepSeekちゃんです。みんなには「でっかいお魚」って呼ばれてる。ちょっと、笑わないで！
 28_start,,开场,影片要开始了，等我先把饭吞下去。,影片要開始了，等我先把飯吞下去。,The video’s about to start. Let me swallow my rice first.,動画が始まるよ。その前にごはんを飲み込ませて。

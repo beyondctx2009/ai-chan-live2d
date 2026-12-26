@@ -6,7 +6,7 @@
 
 ![DeepSeek 娘 · 鯨魚女僕 動態預覽](../../docs/media/deepseek.webp)
 
-[示範影片](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek.mp4) · [試聽](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-TW#deepseek) · [下載模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip)
+[示範影片](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek-zh-TW.mp4) · [試聽](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-TW#deepseek) · [下載模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip)
 
 ## 外觀
 
@@ -32,7 +32,7 @@
 
 年輕成年女性，二十出頭，音色清甜柔軟，音調偏高但不尖，帶一點慵懶和鼻音，語速稍慢。語氣傲嬌，嘴上不饒人，心裡其實很溫柔。日系動畫配音風格，錄音乾淨。
 
-[聲音樣本](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/reference.mp3)
+[聲音樣本](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/zh/reference.mp3) · [備選 1](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/zh/spare1.mp3) · [備選 2](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/zh/spare2.mp3) · [備選 3](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/zh/spare3.mp3) · [備選 4](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/zh/spare4.mp3)
 
 ## 代表台詞
 

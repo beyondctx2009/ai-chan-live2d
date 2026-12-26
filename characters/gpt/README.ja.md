@@ -6,7 +6,7 @@
 
 ![GPTちゃん · 白龍 アニメーションプレビュー](../../docs/media/gpt.webp)
 
-[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#gpt) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
+[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt-ja.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#gpt) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
 
 ## 外見
 
@@ -32,11 +32,11 @@
 
 成人女性。やや低めで温かく厚みのある声。はっきり落ち着いた話し方で、語尾に笑みがにじむ。
 
-[音声サンプル](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/reference.mp3)
+[音声サンプル](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/ja/reference.mp3) · [別案 1](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/ja/spare1.mp3) · [別案 2](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/ja/spare2.mp3) · [別案 3](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/ja/spare3.mp3) · [別案 4](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/ja/spare4.mp3)
 
 ## 代表的なセリフ
 
-| 種類 | セリフ（訳） |
+| 種類 | セリフ |
 | --- | --- |
 | 自己紹介 | みなさんこんにちは、GPTちゃんです。何でも少しずつ知っている白龍だよ。 |
 | 決めゼリフ | 心配しないで。私がしっかり受け止めるから。 |

@@ -6,7 +6,7 @@
 
 ![DeepSeek-chan · Whale Maid animated preview](../../docs/media/deepseek.webp)
 
-[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#deepseek) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip)
+[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek-en.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#deepseek) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip)
 
 ## Looks
 
@@ -32,11 +32,11 @@ Likes white rice, sleep and the deep sea. Dislikes staying up late, busy servers
 
 Young adult woman, sweet and soft, fairly high but not shrill, a little lazy and nasal, slightly slow. Prickly in tone, gentle underneath.
 
-[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/reference.mp3)
+[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/en/reference.mp3) · [Alternative 1](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/en/spare1.mp3) · [Alternative 2](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/en/spare2.mp3) · [Alternative 3](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/en/spare3.mp3) · [Alternative 4](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/en/spare4.mp3)
 
 ## Signature lines
 
-| Type | Line (translated) |
+| Type | Line |
 | --- | --- |
 | Self-introduction | I’m DeepSeek-chan. Everyone calls me Big Fat Fish. Hey, no laughing! |
 | Signature line | Do you really think I’m cheap? Fine, a discount, but only for you. |

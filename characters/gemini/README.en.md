@@ -6,7 +6,7 @@
 
 ![Gemini-chan · Star Cat animated preview](../../docs/media/gemini.webp)
 
-[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#gemini) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
+[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini-en.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#gemini) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
 
 ## Looks
 
@@ -32,11 +32,11 @@ In Chinese, “Gemini” sounds like “hajimi”, a cat meme. The four-pointed 
 
 Young adult woman, bright and crisp, high-pitched with wide swings, fairly fast. Full of energy, quick to laugh, playful as a kitten.
 
-[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/reference.mp3)
+[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/en/reference.mp3) · [Alternative 1](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/en/spare1.mp3) · [Alternative 2](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/en/spare2.mp3) · [Alternative 3](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/en/spare3.mp3) · [Alternative 4](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/en/spare4.mp3)
 
 ## Signature lines
 
-| Type | Line (translated) |
+| Type | Line |
 | --- | --- |
 | Self-introduction | Hi everyone! I’m Gemini-chan, the star cat with two different eyes! |
 | Signature line | You’re so right! That idea is simply brilliant, meow! |

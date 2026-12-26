@@ -6,7 +6,7 @@
 
 ![GPT-chan · White Dragon animated preview](../../docs/media/gpt.webp)
 
-[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#gpt) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
+[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt-en.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#gpt) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
 
 ## Looks
 
@@ -32,11 +32,11 @@ Likes good questions, making things clear, and people who remember to say thanks
 
 Adult woman, mid-low pitch, warm and full with a slight husky magnetism. Clear and unhurried, confident, with a smile at the end of each phrase.
 
-[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/reference.mp3)
+[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/en/reference.mp3) · [Alternative 1](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/en/spare1.mp3) · [Alternative 2](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/en/spare2.mp3) · [Alternative 3](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/en/spare3.mp3) · [Alternative 4](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/en/spare4.mp3)
 
 ## Signature lines
 
-| Type | Line (translated) |
+| Type | Line |
 | --- | --- |
 | Self-introduction | Hello everyone, I’m GPT-chan, a white dragon who knows a little of everything. |
 | Signature line | Don’t worry. I’ll catch you, steadily. |

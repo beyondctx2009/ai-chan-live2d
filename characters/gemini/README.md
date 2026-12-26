@@ -6,7 +6,7 @@
 
 ![Gemini 娘 · 星星猫 动态预览](../../docs/media/gemini.webp)
 
-[演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#gemini) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
+[演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini-zh-CN.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#gemini) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
 
 ## 外观
 
@@ -32,7 +32,7 @@ Gemini 的中文谐音“哈基米”和猫的梗连在一起；四角星来自�
 
 年轻成年女性，二十岁左右，音色明亮清脆，音调高，起伏大，语速偏快。语气元气满满、爱笑、俏皮像小猫。日系动画配音风格，录音干净。
 
-[声音样本](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/reference.mp3)
+[声音样本](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/zh/reference.mp3) · [备选 1](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/zh/spare1.mp3) · [备选 2](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/zh/spare2.mp3) · [备选 3](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/zh/spare3.mp3) · [备选 4](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/zh/spare4.mp3)
 
 ## 代表台词
 

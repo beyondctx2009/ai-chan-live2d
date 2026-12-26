@@ -6,7 +6,7 @@
 
 ![Geminiちゃん · 星ねこ アニメーションプレビュー](../../docs/media/gemini.webp)
 
-[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#gemini) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
+[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini-ja.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#gemini) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
 
 ## 外見
 
@@ -32,11 +32,11 @@
 
 若い成人女性。明るく澄んだ高めの声で、抑揚が大きく、やや早口。元気いっぱいでよく笑い、子猫のようにいたずらっぽい。
 
-[音声サンプル](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/reference.mp3)
+[音声サンプル](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/ja/reference.mp3) · [別案 1](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/ja/spare1.mp3) · [別案 2](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/ja/spare2.mp3) · [別案 3](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/ja/spare3.mp3) · [別案 4](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/ja/spare4.mp3)
 
 ## 代表的なセリフ
 
-| 種類 | セリフ（訳） |
+| 種類 | セリフ |
 | --- | --- |
 | 自己紹介 | みんなこんにちは！ Geminiちゃんだよ、左右の目の色が違う星ねこ！ |
 | 決めゼリフ | まったくその通り！ そのアイデア、最高すぎにゃ！ |

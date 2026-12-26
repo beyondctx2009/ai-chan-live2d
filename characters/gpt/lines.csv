@@ -22,8 +22,8 @@
 21_shy,Y,害羞,突、突然这样夸我，我会不好意思的。,突、突然這樣誇我，我會不好意思的。,P-praising me out of nowhere like that… you’re making me shy.,そ、そんなに急に褒められると、照れちゃう。
 22_sad,D,难过,对不起，这次没能帮上你的忙。,對不起，這次沒能幫上你的忙。,I’m sorry I couldn’t help you this time.,ごめんね、今回は力になれなかった。
 23_angry,A,生气,我真的要生气了喔，龙生气可是很可怕的。,我真的要生氣了喔，龍生氣可是很可怕的。,"I’m really going to get angry, you know. An angry dragon is scary.",本当に怒るよ。龍が怒ると怖いんだから。
-24_sigh,X,叹气,唉……又是这个错误讯息。,唉……又是這個錯誤訊息。,Sigh… that error message again.,はぁ……またこのエラーメッセージ。
-25_doze,Z,打瞌睡,呼……我没睡，我只是在节省算力……,呼……我沒睡，我只是在節省算力……,"Zzz… I’m not asleep, I’m just saving compute…",すぅ……寝てないよ、計算資源を節約しているだけ……
+24_sigh,X,叹气,唉……又是这个错误讯息。,唉……又是這個錯誤訊息。,Oh… not that error message again.,はぁ……またこのエラーメッセージ。
+25_doze,Z,打瞌睡,呼……我没睡，我只是在节省算力……,呼……我沒睡，我只是在節省算力……,"Mmm… I’m not asleep, I’m just saving compute…",すぅ……寝てないよ、計算資源を節約しているだけ……
 26_sign,M,招牌台词,别担心，我会稳稳地接住你。,別擔心，我會穩穩地接住你。,"Don’t worry. I’ll catch you, steadily.",心配しないで。私がしっかり受け止めるから。
 27_intro,,自我介绍,大家好，我是 GPT 娘，一只什么都懂一点的白龙。,大家好，我是 GPT 娘，一隻什麼都懂一點的白龍。,"Hello everyone, I’m GPT-chan, a white dragon who knows a little of everything.",みなさんこんにちは、GPTちゃんです。何でも少しずつ知っている白龍だよ。
 28_start,,开场,那么，今天的影片正式开始。,那麼，今天的影片正式開始。,"And now, today’s video officially begins.",それでは、今日の動画を始めます。

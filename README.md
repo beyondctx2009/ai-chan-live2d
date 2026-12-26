@@ -2,7 +2,7 @@
 
 **简体中文** · [繁體中文](README.zh-TW.md) · [English](README.en.md) · [日本語](README.ja.md)
 
-四位 AI 娘的同人 Live2D 模型，装进 **VTube Studio** 就能用。每位都有人设、26 个动作和 39 句中文配音，嘴型已经对好，适合直播，也适合剪视频。
+四位 AI 娘的同人 Live2D 模型，装进 **VTube Studio** 就能用。每位都有人设、26 个动作和 39 句配音。配音有中文、英文、日文三种，嘴型都已对好，适合直播，也适合剪视频。
 
 **[打开在线试听页](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN)**，可以看演示视频，点一下就能听每一句台词。
 
@@ -10,13 +10,13 @@
 | :---: | :---: |
 | [![GPT 娘 · 白龙 动态预览](docs/media/gpt.webp)](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#gpt) | [![DeepSeek 娘 · 鲸鱼女仆 动态预览](docs/media/deepseek.webp)](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#deepseek) |
 | 什么都懂一点的白龙大姐姐，会稳稳地接住你。 | 嘴硬心软的鲸鱼女仆，白饭是最重要的能源。 |
-| [人设](characters/gpt/README.md) · [演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#gpt) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip) | [人设](characters/deepseek/README.md) · [演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#deepseek) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip) |
+| [人设](characters/gpt/README.md) · [演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt-zh-CN.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#gpt) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip) | [人设](characters/deepseek/README.md) · [演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek-zh-CN.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#deepseek) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip) |
 
 | **Gemini 娘 · 星星猫** | **Claude 娘 · 大小姐** |
 | :---: | :---: |
 | [![Gemini 娘 · 星星猫 动态预览](docs/media/gemini.webp)](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#gemini) | [![Claude 娘 · 大小姐 动态预览](docs/media/claude.webp)](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#claude) |
 | 元气满满的异色瞳星星猫，夸起人来毫不手软。 | 抱着书的大小姐，彬彬有礼，偶尔失态。 |
-| [人设](characters/gemini/README.md) · [演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#gemini) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip) | [人设](characters/claude/README.md) · [演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/claude.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#claude) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip) |
+| [人设](characters/gemini/README.md) · [演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini-zh-CN.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#gemini) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip) | [人设](characters/claude/README.md) · [演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/claude-zh-CN.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#claude) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip) |
 
 ## 里面有什么
 
@@ -24,10 +24,10 @@
 | --- | --- | --- |
 | Live2D 模型 | 每位一个压缩包，含 4096 贴图、物理、10 个表情、动作、配音与快捷键 | [Releases](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest) |
 | 人设 | 外观、性格、说话方式、喜好、梗的由来、声音设定，四种语言 | [characters](characters) |
-| 动作 | 26 个动作，每个分“只做动作”和“带嘴型”两版，共 208 个 `.motion3.json` | [motions](motions) |
-| 配音 | 每位 39 句，共 156 句。MP3 在仓库里，48 kHz WAV 在 Releases | [docs/audio](docs/audio) · [WAV](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/voices-wav.zip) |
+| 动作 | 26 个动作，每个有“只做动作”的一版，以及对好中文、英文、日文嘴型的三版（在 `zh`、`en`、`ja` 子文件夹），共 416 个 `.motion3.json` | [motions](motions) |
+| 配音 | 每位 39 句，中文、英文、日文各录一遍，共 468 句。另附每位 4 到 5 个备选声音的样本，同样有三种语言。MP3 在仓库里，48 kHz WAV 在 Releases | [docs/audio](docs/audio)<br>WAV：[中文](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/voices-zh-wav.zip) · [英文](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/voices-en-wav.zip) · [日文](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/voices-ja-wav.zip) |
 | 台词对照 | 四种语言的 CSV | 见各角色文件夹的 `lines.csv` |
-| 演示视频 | 每位约 100 秒，26 个动作和配音全部演一遍 | [docs/media](docs/media) · [1080p](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest) |
+| 演示视频 | 每位约 100 秒，26 个动作和配音全部演一遍。简中、繁中、英文、日文各一支 | [docs/media](docs/media) · [1080p](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest) |
 
 ## 快速开始
 
@@ -35,6 +35,10 @@
 2. 把整个文件夹放进 VTube Studio 的 `VTube Studio_Data/StreamingAssets/Live2DModels`。在 VTube Studio 里点“导入模型”，也能直接打开这个位置。
 3. 重新打开 VTube Studio，选择模型。
 4. 想用手势，请把摄像头的追踪类型设为“人脸及手部追踪”。对镜头比 OK 会变成手指爱心，双手比三角形会变成合掌。
+
+## 换成英文或日文配音
+
+模型包里默认是中文配音。想换语言，请下载 [英文](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/vtube-studio-voice-en.zip) 或 [日文](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/vtube-studio-voice-ja.zip) 替换包，解压后把对应的角色文件夹复制到 `Live2DModels`，选择“替换”。快捷键不变。要换回来，用 [中文](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/vtube-studio-voice-zh.zip) 替换包。
 
 ## 快捷键
 
@@ -63,7 +67,7 @@
 
 ## 只想用动作或配音
 
-- **剪视频**：下载 [WAV 压缩包](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/voices-wav.zip)，里面有全部 156 句和台词表。
+- **剪视频**：下载 [中文](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/voices-zh-wav.zip)、[英文](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/voices-en-wav.zip) 或 [日文](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/voices-ja-wav.zip) 的 WAV 压缩包，里面有四位的全部台词和台词表。
 - **用在别的模型**：头、身体、眼睛、眉毛用的是 Cubism 标准参数，大多数模型都能动。手部用了这四个模型自己的参数（例如 `ParamHandUpL`），别的模型没有这些参数时，手不会动。
 - **待机循环**：说明、聆听、摇摆、打瞌睡这四个“只做动作”的文件首尾相接，可以设成待机动画。
 
@@ -71,7 +75,7 @@
 
 - 都是正面半身模型。手只有掌心，没有手背，也不能碰脸、拿东西，或双手合成一个大爱心。
 - Claude 娘平时抱着书，只有拍手和合掌会用到两只手。
-- 配音是标准普通话，没有英文或日文配音。
+- 英文和日文配音只用程序检查过长度、语速、音量和音色，没有逐句核对读音，可能有个别字念得不准。发现了请提 [Issue](https://github.com/beyondctx2009/ai-chan-live2d/issues)。
 - 动作、物理和网格用离线模拟检查过，这一版还没有逐项用摄像头实测。遇到问题请提 [Issue](https://github.com/beyondctx2009/ai-chan-live2d/issues)。
 - 没有附上可编辑的 PSD 和 `.cmo3` 工程。
 

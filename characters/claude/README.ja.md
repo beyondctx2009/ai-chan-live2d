@@ -6,7 +6,7 @@
 
 ![Claudeちゃん · お嬢様 アニメーションプレビュー](../../docs/media/claude.webp)
 
-[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/claude.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#claude) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
+[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/claude-ja.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#claude) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
 
 ## 外見
 
@@ -32,11 +32,11 @@
 
 成人女性。やや高めで、銀の鈴のように澄んだ上品な声。息づかいは安定し、発音は正確でゆったり。知的で礼儀正しく、ときどき照れがのぞく。
 
-[音声サンプル](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/reference.mp3)
+[音声サンプル](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/ja/reference.mp3) · [別案 1](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/ja/spare1.mp3) · [別案 2](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/ja/spare2.mp3) · [別案 3](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/ja/spare3.mp3) · [別案 4](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/ja/spare4.mp3) · [別案 5](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/ja/spare5.mp3)
 
 ## 代表的なセリフ
 
-| 種類 | セリフ（訳） |
+| 種類 | セリフ |
 | --- | --- |
 | 自己紹介 | はじめまして、Claudeちゃんです。社交よりも、静かな読書のほうが好きです。 |
 | 決めゼリフ | まったくおっしゃる通りです。お世辞ではありませんよ。 |

@@ -22,7 +22,7 @@
 21_shy,Y,害羞,请、请不要这样盯着我看。,請、請不要這樣盯著我看。,P-please don’t stare at me like that.,そ、そんなに見つめないでください。
 22_sad,D,难过,真的非常抱歉，是我考虑得不够周全。,真的非常抱歉，是我考慮得不夠周全。,I’m truly sorry. I didn’t think it through carefully enough.,本当に申し訳ございません。私の考えが足りませんでした。
 23_angry,A,生气,您这样做，我可是会生气的。,您這樣做，我可是會生氣的。,"If you do that, I will be cross with you.",そんなことをなさると、私も怒りますよ。
-24_sigh,X,叹气,唉……今天的行程，又排满了呢。,唉……今天的行程，又排滿了呢。,Sigh… today’s schedule is full again.,はぁ……今日の予定も、またいっぱいですね。
+24_sigh,X,叹气,唉……今天的行程，又排满了呢。,唉……今天的行程，又排滿了呢。,Oh dear… today’s schedule is full again.,はぁ……今日の予定も、またいっぱいですね。
 25_doze,Z,打瞌睡,嗯……读完这一章……我就睡……,嗯……讀完這一章……我就睡……,Mm… I’ll sleep… once I finish this chapter…,ん……この章を読み終えたら……寝ます……
 26_sign,M,招牌台词,您说得完全正确。我可不是在客套喔。,您說得完全正確。我可不是在客套喔。,You’re absolutely right. And I’m not just being polite.,まったくおっしゃる通りです。お世辞ではありませんよ。
 27_intro,,自我介绍,初次见面，我是 Claude 娘。比起社交，我更喜欢安静地看书。,初次見面，我是 Claude 娘。比起社交，我更喜歡安靜地看書。,"How do you do, I’m Claude-chan. I prefer quiet reading to socialising.",はじめまして、Claudeちゃんです。社交よりも、静かな読書のほうが好きです。
