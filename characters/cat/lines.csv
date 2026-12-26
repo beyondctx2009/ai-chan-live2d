@@ -1,0 +1,40 @@
+﻿file,hotkey,type,zh-CN,zh-TW,en,ja
+01_wave,W,打招呼,哈啰哈啰！猫猫来啰！,哈囉哈囉！貓貓來囉！,"Hello, hello! Kitty’s here!",ハローハロー！ ねこねこが来たよ！
+02_bye,G,再见,掰掰喵！要想我喔！,掰掰喵！要想我喔！,"Bye-bye, meow! Miss me, okay?",バイバイにゃ！ さみしがってね！
+03_clap,B,拍手称赞,你也太厉害了吧！猫猫给你一百分！,你也太厲害了吧！貓貓給你一百分！,You’re amazing! Kitty gives you a hundred points!,すごすぎ！ ねこねこが百点あげちゃう！
+04_please,P,合掌拜托,拜托拜托！再给我一个罐罐！,拜託拜託！再給我一個罐罐！,"Please, please! One more can for me!",お願いお願い！ 缶詰をもう一個ちょうだい！
+05_heart,H,比爱心,比心！最喜欢你了喵！,比心！最喜歡你了喵！,"Heart! I like you the most, meow!",ハート！ だーいすきにゃ！
+06_laugh,L,大笑,哈哈哈哈！这个太好笑了啦！,哈哈哈哈！這個太好笑了啦！,Hahahaha! That’s so funny!,あははははは！ これ、おもしろすぎ！
+07_surprise,S,惊讶,哇！这是什么？好厉害！,哇！這是什麼？好厲害！,Wow! What’s this? It’s amazing!,わあ！ これ何？ すごい！
+08_cheer,U,欢呼,太强啦！我们成功啦！,太強啦！我們成功啦！,Awesome! We did it!,最強！ 大成功だー！
+09_fight,F,加油,加油加油！你一定可以做到的喵！,加油加油！你一定可以做到的喵！,"Go, go! You can definitely do it, meow!",がんばれがんばれ！ 絶対できるにゃ！
+10_think,Q,思考,嗯……猫猫的脑袋正在转……,嗯……貓貓的腦袋正在轉……,Hmm… Kitty’s brain is spinning…,うーん……ねこねこの頭が回転中……
+11_idea,I,想到了,叮！猫猫有一个好点子！,叮！貓貓有一個好點子！,Ding! Kitty has a great idea!,ピコーン！ いいこと思いついた！
+12_explain,T,说明,你看你看，这个是这样，然后那个是那样！,你看你看，這個是這樣，然後那個是那樣！,"Look, look, this one goes like this, and that one goes like that!",見て見て、これはこうで、それはそう！
+13_show,O,介绍,锵锵！快看这个！,鏘鏘！快看這個！,Ta-da! Look at this!,じゃじゃーん！ これ見て！
+14_count,C,数一二三,一、二、三，跳！,一、二、三，跳！,"One, two, three, jump!",1、2、3、ジャンプ！
+15_no,N,不行,不可以喵！这个是猫猫的！,不可以喵！這個是貓貓的！,"No way, meow! This one is Kitty’s!",だめにゃ！ これはねこねこの！
+16_ok,K,没问题,收到！马上就好！,收到！馬上就好！,Got it! Coming right up!,了解！ すぐできるよ！
+17_peace,V,比耶,耶！来拍照！笑一个喵！,耶！來拍照！笑一個喵！,"Yay! Photo time! Smile, meow!",イェイ！ 写真とるよ！ 笑ってにゃ！
+18_listen,E,聆听,嗯嗯，然后呢然后呢？,嗯嗯，然後呢然後呢？,"Mm-hm, and then? And then?",うんうん、それでそれで？
+19_search,R,找东西,咦？猫猫刚刚要做什么来着？,咦？貓貓剛剛要做什麼來著？,Huh? What was Kitty about to do again?,あれ？ ねこねこ、何しようとしてたんだっけ？
+20_sway,J,摇摆,摇啊摇，跟着猫猫一起摇！,搖啊搖，跟著貓貓一起搖！,"Sway, sway, sway along with Kitty!",ゆーらゆら、ねこねこと一緒に揺れよう！
+21_shy,Y,害羞,欸嘿嘿，再多夸我一点嘛。,欸嘿嘿，再多誇我一點嘛。,"Hehehe, praise me a little more.",えへへ、もうちょっと褒めて。
+22_sad,D,难过,呜呜，猫猫搞砸了……,嗚嗚，貓貓搞砸了……,"Waaah, Kitty messed up…",うわーん、ねこねこ失敗しちゃった……
+23_angry,A,生气,不准欺负我的朋友！猫猫要哈气了！,不准欺負我的朋友！貓貓要哈氣了！,Don’t you bully my friends! Kitty’s going to hiss!,友だちをいじめるな！ シャーってするよ！
+24_sigh,X,叹气,唉，又要重来一次了喵。,唉，又要重來一次了喵。,"Sigh, we have to start all over again, meow.",はぁ、またやり直しにゃ。
+25_doze,Z,打瞌睡,呼噜呼噜……小鱼干……,呼嚕呼嚕……小魚乾……,Purr… purr… dried fish…,ごろごろ……煮干し……
+26_sign,M,招牌台词,你说得太对了！这个想法简直绝了喵！,你說得太對了！這個想法簡直絕了喵！,"You’re so right! That idea is simply brilliant, meow!",まったくその通り！ そのアイデア、最高すぎにゃ！
+27_intro,,自我介绍,大家好！我是 Gemini 娘，两只眼睛不一样颜色的星星猫猫！,大家好！我是 Gemini 娘，兩隻眼睛不一樣顏色的星星貓貓！,"Hi everyone! I’m Gemini-chan, the star cat with two different eyes!",みんなこんにちは！ Geminiちゃんだよ、左右の目の色が違う星ねこ！
+28_start,,开场,节目开始啰！大家坐好了吗？,節目開始囉！大家坐好了嗎？,The show’s starting! Is everyone sitting down?,番組スタート！ みんな座った？
+29_end,,结尾,喜欢的话，按赞、订阅、开启小铃铛，喵！,喜歡的話，按讚、訂閱、開啟小鈴鐺，喵！,"If you liked it, like, subscribe and ring the bell, meow!",気に入ったら、高評価、登録、ベルもオンにしてにゃ！
+30_sub,,感谢订阅,有新朋友订阅了！欢迎欢迎喵！,有新朋友訂閱了！歡迎歡迎喵！,"A new friend subscribed! Welcome, welcome, meow!",新しい友だちが登録してくれた！ ようこそようこそにゃ！
+31_wait,,请稍等,等一下下喔，猫猫去拿个东西！,等一下下喔，貓貓去拿個東西！,"Wait a second, Kitty’s going to grab something!",ちょっと待ってて、ねこねこが取ってくる！
+32_oops,,说错了,啊，猫猫又忘记了。欸嘿。,啊，貓貓又忘記了。欸嘿。,"Ah, Kitty forgot again. Hehe.",あ、また忘れちゃった。えへへ。
+33_done,,完成,搞定！快夸夸我！,搞定！快誇誇我！,"All set! Praise me, quick!",できた！ 早く褒めて！
+34_thanks,,道谢,谢谢你！你真的太棒了喵！,謝謝你！你真的太棒了喵！,"Thank you! You’re really the best, meow!",ありがとう！ ほんとに最高にゃ！
+35_morning,,早安,早安早安！太阳晒屁股啰！,早安早安！太陽曬屁股囉！,"Morning, morning! The sun’s already up!",おはようおはよう！ お日さまはもう高いよ！
+36_night,,晚安,晚安喵，梦里也要一起玩喔。,晚安喵，夢裡也要一起玩喔。,"Good night, meow. Let’s play in our dreams too.",おやすみにゃ、夢の中でも遊ぼうね。
+37_catch1,,口头禅一,这是极其、极其、极其重要的事喵！,這是極其、極其、極其重要的事喵！,"This is extremely, extremely, extremely important, meow!",これは極めて、極めて、極めて大事なことにゃ！
+38_catch2,,口头禅二,图片、声音、影片，猫猫通通看得懂！,圖片、聲音、影片，貓貓通通看得懂！,"Pictures, sound, video: Kitty understands them all!",画像も、音も、動画も、ねこねこは全部わかる！
+39_catch3,,口头禅三,别急别急，口袋里还有好东西！,別急別急，口袋裡還有好東西！,"No rush, no rush, there’s more good stuff in my pocket!",あわてないあわてない、ポケットにまだいいものがあるよ！

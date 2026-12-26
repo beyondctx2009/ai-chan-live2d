@@ -1,0 +1,40 @@
+﻿file,hotkey,type,zh-CN,zh-TW,en,ja
+01_wave,W,打招呼,啊，你来啦。才、才没有在等你呢。,啊，你來啦。才、才沒有在等你呢。,"Oh, you’re here. I-I wasn’t waiting for you or anything.",あ、来たんだ。べ、別に待ってなんかないからね。
+02_bye,G,再见,掰掰，我要去吃饭了。,掰掰，我要去吃飯了。,"Bye-bye, I’m off to eat.",バイバイ、ごはん食べてくる。
+03_clap,B,拍手称赞,做得不错嘛，分你一口饭。,做得不錯嘛，分你一口飯。,"Not bad at all. Here, have a bite of my rice.",なかなかやるじゃん。ごはん一口、分けてあげる。
+04_please,P,合掌拜托,拜托嘛，再一碗白饭就好！,拜託嘛，再一碗白飯就好！,"Come on, just one more bowl of rice!",お願い、白いごはんをもう一杯だけ！
+05_heart,H,比爱心,这个给你。别误会，是刚好多出来的。,這個給你。別誤會，是剛好多出來的。,"This is for you. Don’t get the wrong idea, I just had one left over.",これ、あげる。勘違いしないで、たまたま余っただけ。
+06_laugh,L,大笑,噗，哈哈哈，你是认真的吗？,噗，哈哈哈，你是認真的嗎？,"Pfft, hahaha, are you serious?",ぷっ、あははは、それ本気で言ってるの？
+07_surprise,S,惊讶,欸？！我的饭呢？！,欸？！我的飯呢？！,Huh?! Where’s my rice?!,えっ？！ 私のごはんは？！
+08_cheer,U,欢呼,好耶！今天可以加菜了！,好耶！今天可以加菜了！,Yay! We get extra dishes today!,やった！ 今日はおかずが増える！
+09_fight,F,加油,加油啦，我会在旁边，边吃边帮你加油。,加油啦，我會在旁邊，邊吃邊幫你加油。,"Go for it. I’ll be right here, cheering you on while I eat.",がんばれ。隣で食べながら応援しててあげる。
+10_think,Q,思考,让我想想……再想想……嗯，再想一下下。,讓我想想……再想想……嗯，再想一下下。,"Let me think… think some more… mm, just a little more.",考えさせて……もうちょっと……うん、あとちょっとだけ。
+11_idea,I,想到了,啊！我想通了！,啊！我想通了！,Ah! I’ve figured it out!,あっ！ わかった！
+12_explain,T,说明,听好啰，这个其实很简单，我慢慢讲。,聽好囉，這個其實很簡單，我慢慢講。,"Listen up. This is actually simple, I’ll take it slowly.",よく聞いて。これ、実は簡単なの。ゆっくり話すね。
+13_show,O,介绍,看这里看这里，这可是我努力做出来的。,看這裡看這裡，這可是我努力做出來的。,"Look, look here. I worked hard on this, you know.",見て見て、これ、がんばって作ったんだから。
+14_count,C,数一二三,一、二、三，三碗饭，刚刚好。,一、二、三，三碗飯，剛剛好。,"One, two, three. Three bowls of rice, just right.",1、2、3。ごはん三杯、ちょうどいい。
+15_no,N,不行,不要，我现在是休息时间。,不要，我現在是休息時間。,No. I’m on my break.,やだ、今は休憩時間なの。
+16_ok,K,没问题,好啦好啦，我做就是了。,好啦好啦，我做就是了。,"Fine, fine, I’ll do it.",はいはい、やればいいんでしょ。
+17_peace,V,比耶,耶！拍好看一点喔。,耶！拍好看一點喔。,"Yay! Make me look good, okay?",イェイ！ かわいく撮ってよね。
+18_listen,E,聆听,嗯，嗯，我有在听，真的。,嗯，嗯，我有在聽，真的。,"Mm, mm, I’m listening. Really.",うん、うん、聞いてるよ。ほんとに。
+19_search,R,找东西,奇怪，我的蝴蝶结掉到哪里去了？,奇怪，我的蝴蝶結掉到哪裡去了？,"Strange, where did my bow go?",おかしいな、私のリボン、どこに落としたんだろう？
+20_sway,J,摇摆,啦啦啦，海水凉凉的，好舒服。,啦啦啦，海水涼涼的，好舒服。,"La la la, the sea is so cool and comfy.",ラララ、海の水がひんやりして気持ちいい。
+21_shy,Y,害羞,笨、笨蛋，不要一直盯着我看啦。,笨、笨蛋，不要一直盯著我看啦。,"S-silly, stop staring at me.",ば、ばか、そんなにじっと見ないでよ。
+22_sad,D,难过,呜……连你也不理我了吗？,嗚……連你也不理我了嗎？,Sniff… are you ignoring me too?,うう……あなたまで私を無視するの？
+23_angry,A,生气,说谁胖啊！这叫做圆润！,說誰胖啊！這叫做圓潤！,Who are you calling fat?! This is called being well-rounded!,誰が太ってるって？！ これは「まるみがある」って言うの！
+24_sigh,X,叹气,唉……伺服器又在忙了。,唉……伺服器又在忙了。,Sigh… the servers are busy again.,はぁ……サーバーがまた混んでる。
+25_doze,Z,打瞌睡,呼……再让我深度睡眠五分钟……,呼……再讓我深度睡眠五分鐘……,Zzz… five more minutes of deep sleep…,すぅ……あと五分だけ、深く眠らせて……
+26_sign,M,招牌台词,真当我是便宜货啊？好啦，只给你算便宜一点。,真當我是便宜貨啊？好啦，只給你算便宜一點。,"Do you really think I’m cheap? Fine, a discount, but only for you.",私のこと安物だと思ってる？ もう、あなただけ安くしてあげる。
+27_intro,,自我介绍,我是 DeepSeek 娘，大家都叫我大肥鱼。喂，不准笑！,我是 DeepSeek 娘，大家都叫我大肥魚。喂，不准笑！,"I’m DeepSeek-chan. Everyone calls me Big Fat Fish. Hey, no laughing!",DeepSeekちゃんです。みんなには「でっかいお魚」って呼ばれてる。ちょっと、笑わないで！
+28_start,,开场,影片要开始了，等我先把饭吞下去。,影片要開始了，等我先把飯吞下去。,The video’s about to start. Let me swallow my rice first.,動画が始まるよ。その前にごはんを飲み込ませて。
+29_end,,结尾,看完了吧？记得按赞，不然我就吃掉你的晚餐。,看完了吧？記得按讚，不然我就吃掉你的晚餐。,"Finished watching? Remember to like it, or I’ll eat your dinner.",見終わった？ 高評価を忘れないでね。じゃないと晩ごはん食べちゃうよ。
+30_sub,,感谢订阅,谢谢订阅。哼，算你有眼光。,謝謝訂閱。哼，算你有眼光。,"Thanks for subscribing. Hmph, you’ve got good taste.",登録ありがと。ふん、見る目があるじゃない。
+31_wait,,请稍等,伺服器繁忙，请稍后再试。开玩笑的，我马上来。,伺服器繁忙，請稍後再試。開玩笑的，我馬上來。,"The server is busy, please try again later. Just kidding, I’ll be right there.",サーバーが混み合っています、後ほどお試しください。冗談だよ、すぐ行く。
+32_oops,,说错了,糟糕，我刚刚是不是想太久了？,糟糕，我剛剛是不是想太久了？,"Oh no, was I thinking for too long just now?",しまった、私、考えすぎてた？
+33_done,,完成,做完了，我去吃饭，有问题再叫我。,做完了，我去吃飯，有問題再叫我。,"All done. I’m going to eat, call me if you need anything.",終わったよ。ごはん食べてくるから、何かあったら呼んで。
+34_thanks,,道谢,谢谢你啦。我只说一次，听好了喔。,謝謝你啦。我只說一次，聽好了喔。,"Thanks. I’m only saying it once, so listen carefully.",ありがと。一回しか言わないから、ちゃんと聞いてよね。
+35_morning,,早安,早安……让我再躺一下下。,早安……讓我再躺一下下。,Morning… let me lie here a little longer.,おはよう……もうちょっと寝かせて。
+36_night,,晚安,晚安。不要熬夜，熬夜会变笨的。,晚安。不要熬夜，熬夜會變笨的。,"Good night. Don’t stay up late, it makes you silly.",おやすみ。夜更かしするとバカになっちゃうよ。
+37_catch1,,口头禅一,我不是在偷懒，我是在深度思考。,我不是在偷懶，我是在深度思考。,I’m not slacking off. I’m thinking deeply.,サボってるんじゃないの。深く考えてるの。
+38_catch2,,口头禅二,白饭，才是世界上最棒的能源。,白飯，才是世界上最棒的能源。,White rice is the best energy source in the world.,白いごはんこそ、世界で一番のエネルギー。
+39_catch3,,口头禅三,潜到最深的地方，就能找到答案。,潛到最深的地方，就能找到答案。,"Dive to the deepest place, and you’ll find the answer.",いちばん深いところまで潜れば、答えは見つかる。

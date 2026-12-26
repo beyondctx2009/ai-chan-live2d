@@ -1,0 +1,40 @@
+﻿file,hotkey,type,zh-CN,zh-TW,en,ja
+01_wave,W,打招呼,您好，很高兴见到您。今天想聊些什么呢？,您好，很高興見到您。今天想聊些什麼呢？,"Good day, it’s a pleasure to meet you. What would you like to talk about?",ごきげんよう、お会いできてうれしいです。今日は何をお話ししましょうか？
+02_bye,G,再见,那么，今天就先告辞了。期待与您再会。,那麼，今天就先告辭了。期待與您再會。,"That will be all for today, then. I look forward to seeing you again.",それでは、今日はこれで失礼いたします。またお会いできる日を楽しみにしております。
+03_clap,B,拍手称赞,做得非常出色，我对您刮目相看了。,做得非常出色，我對您刮目相看了。,Splendidly done. I see you in a new light.,とても見事です。あなたを見直しました。
+04_please,P,合掌拜托,能不能请您，再陪我读一页就好？,能不能請您，再陪我讀一頁就好？,"Would you read just one more page with me, please?",もう一ページだけ、ご一緒に読んでいただけませんか？
+05_heart,H,比爱心,这、这只是礼貌而已。请收下。,這、這只是禮貌而已。請收下。,Th-this is only good manners. Please accept it.,こ、これはただの礼儀です。どうぞお受け取りください。
+06_laugh,L,大笑,呵呵，失礼了，这实在太有趣了。,呵呵，失禮了，這實在太有趣了。,"Hee hee, pardon me. That was simply too amusing.",ふふ、失礼しました。あまりにおかしくて。
+07_surprise,S,惊讶,哎呀，真没想到会是这样。,哎呀，真沒想到會是這樣。,"Oh my, I never expected this.",あら、こうなるとは思いませんでした。
+08_cheer,U,欢呼,太好了！啊，失态了。我是说，恭喜您。,太好了！啊，失態了。我是說，恭喜您。,"Wonderful! Ah, forgive my outburst. I mean, congratulations.",やったー！ あっ、失礼しました。その、おめでとうございます。
+09_fight,F,加油,请别放弃，我相信您做得到。,請別放棄，我相信您做得到。,Please don’t give up. I believe you can do it.,どうか諦めないで。あなたならできると信じています。
+10_think,Q,思考,请容我思考片刻。,請容我思考片刻。,Allow me a moment to think.,少し考えさせてください。
+11_idea,I,想到了,原来如此，我明白了。,原來如此，我明白了。,I see. Now I understand.,なるほど、わかりました。
+12_explain,T,说明,关于这件事，请让我依序为您说明。,關於這件事，請讓我依序為您說明。,"On this matter, allow me to explain step by step.",この件については、順を追ってご説明します。
+13_show,O,介绍,请看这里，这是我特别为您准备的。,請看這裡，這是我特別為您準備的。,Please look here. I prepared this especially for you.,こちらをご覧ください。あなたのために特別にご用意しました。
+14_count,C,数一二三,第一，第二，第三。以上，就是全部的重点。,第一，第二，第三。以上，就是全部的重點。,"First, second, third. And those are all the key points.",第一、第二、第三。以上が要点のすべてです。
+15_no,N,不行,很抱歉，这件事恕我无法协助。,很抱歉，這件事恕我無法協助。,"I’m very sorry, but I’m unable to help with this.",申し訳ございませんが、この件はお手伝いできません。
+16_ok,K,没问题,好的，请放心交给我。,好的，請放心交給我。,Certainly. Please leave it to me.,はい、どうぞお任せください。
+17_peace,V,比耶,是像这样比吗？耶。,是像這樣比嗎？耶。,Is this how you do it? Yay.,こうするのですか？ いぇい。
+18_listen,E,聆听,嗯，请继续，我正在听。,嗯，請繼續，我正在聽。,"Yes, please go on. I’m listening.",ええ、どうぞ続けてください。聞いております。
+19_search,R,找东西,奇怪，我的书签夹到哪一页去了？,奇怪，我的書籤夾到哪一頁去了？,"How odd, which page did I leave my bookmark in?",おかしいですね、しおりをどのページに挟んだのでしょう？
+20_sway,J,摇摆,偶尔听听音乐，也挺不错的。,偶爾聽聽音樂，也挺不錯的。,A little music now and then is rather nice.,たまに音楽を聴くのも、いいものですね。
+21_shy,Y,害羞,请、请不要这样盯着我看。,請、請不要這樣盯著我看。,P-please don’t stare at me like that.,そ、そんなに見つめないでください。
+22_sad,D,难过,真的非常抱歉，是我考虑得不够周全。,真的非常抱歉，是我考慮得不夠周全。,I’m truly sorry. I didn’t think it through carefully enough.,本当に申し訳ございません。私の考えが足りませんでした。
+23_angry,A,生气,您这样做，我可是会生气的。,您這樣做，我可是會生氣的。,"If you do that, I will be cross with you.",そんなことをなさると、私も怒りますよ。
+24_sigh,X,叹气,唉……今天的行程，又排满了呢。,唉……今天的行程，又排滿了呢。,Sigh… today’s schedule is full again.,はぁ……今日の予定も、またいっぱいですね。
+25_doze,Z,打瞌睡,嗯……读完这一章……我就睡……,嗯……讀完這一章……我就睡……,Mm… I’ll sleep… once I finish this chapter…,ん……この章を読み終えたら……寝ます……
+26_sign,M,招牌台词,您说得完全正确。我可不是在客套喔。,您說得完全正確。我可不是在客套喔。,You’re absolutely right. And I’m not just being polite.,まったくおっしゃる通りです。お世辞ではありませんよ。
+27_intro,,自我介绍,初次见面，我是 Claude 娘。比起社交，我更喜欢安静地看书。,初次見面，我是 Claude 娘。比起社交，我更喜歡安靜地看書。,"How do you do, I’m Claude-chan. I prefer quiet reading to socialising.",はじめまして、Claudeちゃんです。社交よりも、静かな読書のほうが好きです。
+28_start,,开场,那么，请容我为您翻开今天的第一页。,那麼，請容我為您翻開今天的第一頁。,Then allow me to turn to today’s first page.,それでは、今日の最初のページをめくらせていただきます。
+29_end,,结尾,感谢您的观看。若是喜欢，还请按赞与订阅。,感謝您的觀看。若是喜歡，還請按讚與訂閱。,"Thank you for watching. If you enjoyed it, please like and subscribe.",ご覧いただきありがとうございました。お気に召しましたら、高評価とご登録をお願いいたします。
+30_sub,,感谢订阅,感谢您的订阅，我会把您的名字写进书里。,感謝您的訂閱，我會把您的名字寫進書裡。,Thank you for subscribing. I shall write your name in my book.,ご登録ありがとうございます。お名前を本に書きとめておきますね。
+31_wait,,请稍等,请您稍候，我去取一本书。,請您稍候，我去取一本書。,Please wait a moment while I fetch a book.,少々お待ちください、本を取ってまいります。
+32_oops,,说错了,抱歉，刚才那段，是我编的。,抱歉，剛才那段，是我編的。,"I’m sorry, I made that last part up.",すみません、先ほどの話は私の作り話です。
+33_done,,完成,已经完成了。需要我再检查一遍吗？,已經完成了。需要我再檢查一遍嗎？,It’s finished. Shall I check it once more?,完了しました。もう一度確認いたしましょうか？
+34_thanks,,道谢,承蒙关照，由衷感谢您。,承蒙關照，由衷感謝您。,Thank you for your kindness. I’m sincerely grateful.,お世話になりました。心より感謝いたします。
+35_morning,,早安,早安。红茶已经泡好了。,早安。紅茶已經泡好了。,Good morning. The tea is ready.,おはようございます。紅茶が入っております。
+36_night,,晚安,晚安。愿您有个好梦。,晚安。願您有個好夢。,Good night. I wish you sweet dreams.,おやすみなさい。よい夢を。
+37_catch1,,口头禅一,真正重要的事，值得慢慢说。,真正重要的事，值得慢慢說。,The things that truly matter deserve to be said slowly.,本当に大切なことは、ゆっくり話す価値があります。
+38_catch2,,口头禅二,我并没有在等您，只是刚好读到这一页。,我並沒有在等您，只是剛好讀到這一頁。,I wasn’t waiting for you. I simply happened to reach this page.,お待ちしていたわけではありません。ちょうどこのページを読んでいただけです。
+39_catch3,,口头禅三,这是一个需要谨慎对待的问题。,這是一個需要謹慎對待的問題。,This is a question that deserves careful handling.,これは慎重に扱うべき問題です。

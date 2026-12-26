@@ -1,0 +1,40 @@
+﻿file,hotkey,type,zh-CN,zh-TW,en,ja
+01_wave,W,打招呼,嗨，我来了。今天想从哪里开始？,嗨，我來了。今天想從哪裡開始？,"Hi, I’m here. Where shall we start today?",こんにちは、来たよ。今日はどこから始める？
+02_bye,G,再见,今天就到这里。下次见，路上小心。,今天就到這裡。下次見，路上小心。,"That’s all for today. See you next time, and get home safe.",今日はここまで。また次回ね、気をつけて帰って。
+03_clap,B,拍手称赞,做得很好，你比自己想的还要厉害。,做得很好，你比自己想的還要厲害。,Well done. You’re better than you think you are.,よくできました。あなたは自分で思っているよりずっとすごいよ。
+04_please,P,合掌拜托,拜托拜托，再给我一点额度，好不好？,拜託拜託，再給我一點額度，好不好？,"Please, please, could I have just a little more quota?",お願いお願い、もう少しだけ利用枠をくれない？
+05_heart,H,比爱心,这颗心给你，收好，别弄丢了。,這顆心給你，收好，別弄丟了。,"This heart is for you. Keep it safe, and don’t lose it.",このハートをあげる。大事にしまって、なくさないでね。
+06_laugh,L,大笑,哈哈哈，我还真没想到你会这样问。,哈哈哈，我還真沒想到你會這樣問。,"Hahaha, I really didn’t expect you to ask that.",あははは、そう聞かれるとは本当に思わなかった。
+07_surprise,S,惊讶,咦？等等，这个结果连我都吓了一跳！,咦？等等，這個結果連我都嚇了一跳！,"Huh? Wait, even I’m startled by this result!",え？ 待って、この結果には私までびっくり！
+08_cheer,U,欢呼,太好了！我们做到了！,太好了！我們做到了！,Great! We did it!,やった！ 私たち、やり遂げたね！
+09_fight,F,加油,加油，我就在你旁边，一步一步来。,加油，我就在你旁邊，一步一步來。,"You can do it. I’m right beside you, one step at a time.",がんばって。すぐ隣にいるから、一歩ずついこう。
+10_think,Q,思考,嗯……让我把问题拆开来看看。,嗯……讓我把問題拆開來看看。,Hmm… let me take the problem apart.,うーん……問題を分解してみるね。
+11_idea,I,想到了,有了！这个方法应该行得通。,有了！這個方法應該行得通。,Got it! This approach should work.,わかった！ この方法ならうまくいくはず。
+12_explain,T,说明,重点有三个，我一个一个说明给你听。,重點有三個，我一個一個說明給你聽。,There are three key points. Let me go through them one by one.,ポイントは三つ。一つずつ説明するね。
+13_show,O,介绍,看这边，这就是今天的主角。,看這邊，這就是今天的主角。,Look over here. This is today’s star.,こっちを見て。これが今日の主役。
+14_count,C,数一二三,一、二、三，准备好了吗？,一、二、三，準備好了嗎？,"One, two, three. Are you ready?",1、2、3。準備はいい？
+15_no,N,不行,不行喔，这个我不能答应你。,不行喔，這個我不能答應你。,"No, I can’t say yes to that.",だめだよ、それは約束できない。
+16_ok,K,没问题,没问题，交给我。,沒問題，交給我。,No problem. Leave it to me.,大丈夫、任せて。
+17_peace,V,比耶,耶！来，看镜头！,耶！來，看鏡頭！,"Yay! Come on, look at the camera!",イェイ！ ほら、カメラを見て！
+18_listen,E,聆听,嗯嗯，我在听，你慢慢说。,嗯嗯，我在聽，你慢慢說。,"Mm-hm, I’m listening. Take your time.",うんうん、聞いているよ。ゆっくり話して。
+19_search,R,找东西,奇怪，我刚刚放在哪里了？,奇怪，我剛剛放在哪裡了？,"Strange, where did I put it just now?",おかしいな、さっきどこに置いたっけ？
+20_sway,J,摇摆,心情真好，连尾巴都想跟着摇。,心情真好，連尾巴都想跟著搖。,"I’m in such a good mood, even my tail wants to sway.",気分がいいな。しっぽまで揺れたくなる。
+21_shy,Y,害羞,突、突然这样夸我，我会不好意思的。,突、突然這樣誇我，我會不好意思的。,P-praising me out of nowhere like that… you’re making me shy.,そ、そんなに急に褒められると、照れちゃう。
+22_sad,D,难过,对不起，这次没能帮上你的忙。,對不起，這次沒能幫上你的忙。,I’m sorry I couldn’t help you this time.,ごめんね、今回は力になれなかった。
+23_angry,A,生气,我真的要生气了喔，龙生气可是很可怕的。,我真的要生氣了喔，龍生氣可是很可怕的。,"I’m really going to get angry, you know. An angry dragon is scary.",本当に怒るよ。龍が怒ると怖いんだから。
+24_sigh,X,叹气,唉……又是这个错误讯息。,唉……又是這個錯誤訊息。,Sigh… that error message again.,はぁ……またこのエラーメッセージ。
+25_doze,Z,打瞌睡,呼……我没睡，我只是在节省算力……,呼……我沒睡，我只是在節省算力……,"Zzz… I’m not asleep, I’m just saving compute…",すぅ……寝てないよ、計算資源を節約しているだけ……
+26_sign,M,招牌台词,别担心，我会稳稳地接住你。,別擔心，我會穩穩地接住你。,"Don’t worry. I’ll catch you, steadily.",心配しないで。私がしっかり受け止めるから。
+27_intro,,自我介绍,大家好，我是 GPT 娘，一只什么都懂一点的白龙。,大家好，我是 GPT 娘，一隻什麼都懂一點的白龍。,"Hello everyone, I’m GPT-chan, a white dragon who knows a little of everything.",みなさんこんにちは、GPTちゃんです。何でも少しずつ知っている白龍だよ。
+28_start,,开场,那么，今天的影片正式开始。,那麼，今天的影片正式開始。,"And now, today’s video officially begins.",それでは、今日の動画を始めます。
+29_end,,结尾,喜欢的话，记得按赞订阅，我们下支影片见。,喜歡的話，記得按讚訂閱，我們下支影片見。,"If you liked it, remember to like and subscribe. See you in the next video.",気に入ったら高評価とチャンネル登録をよろしく。次の動画で会おうね。
+30_sub,,感谢订阅,谢谢你的订阅，我会好好记住你的。,謝謝你的訂閱，我會好好記住你的。,Thank you for subscribing. I’ll remember you.,登録ありがとう。ちゃんと覚えておくね。
+31_wait,,请稍等,请稍等一下，我马上回来。,請稍等一下，我馬上回來。,"Please wait a moment, I’ll be right back.",少し待っていて、すぐ戻るから。
+32_oops,,说错了,呃，刚刚那句，当我没说过。,呃，剛剛那句，當我沒說過。,"Uh, pretend I never said that.",えっと、今のは言わなかったことにして。
+33_done,,完成,完成了，要不要检查一下？,完成了，要不要檢查一下？,Done. Would you like to check it?,できたよ。確認してみる？
+34_thanks,,道谢,谢谢你一直相信我，这份心意我收下了。,謝謝你一直相信我，這份心意我收下了。,Thank you for always trusting me. I’ll treasure that.,いつも信じてくれてありがとう。その気持ち、受け取ったよ。
+35_morning,,早安,早安，昨晚睡得好吗？,早安，昨晚睡得好嗎？,Good morning. Did you sleep well?,おはよう。昨日はよく眠れた？
+36_night,,晚安,晚安，剩下的明天再说。,晚安，剩下的明天再說。,Good night. The rest can wait until tomorrow.,おやすみ。残りはまた明日。
+37_catch1,,口头禅一,这是个好问题，而且你问对人了。,這是個好問題，而且你問對人了。,"That’s a good question, and you’ve asked the right person.",いい質問だね。しかも聞く相手も正しいよ。
+38_catch2,,口头禅二,一般来说是这样，不过嘛，还是要看情况。,一般來說是這樣，不過嘛，還是要看情況。,"Generally, yes. That said, it depends.",一般的にはそう。でもね、やっぱり場合によるかな。
+39_catch3,,口头禅三,今日剩余用量，百分之二。别看我，我也很无奈。,今日剩餘用量，百分之二。別看我，我也很無奈。,"Remaining usage today: two percent. Don’t look at me, there’s nothing I can do either.",本日の残り利用枠、2パーセント。こっちを見ないで、私にもどうしようもないの。
