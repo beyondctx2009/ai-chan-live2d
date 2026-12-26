@@ -4,9 +4,9 @@
 
 > 嘴硬心软的鲸鱼女仆，白饭是最重要的能源。
 
-![DeepSeek 娘 · 鲸鱼女仆 动态预览](../../docs/media/whale.webp)
+![DeepSeek 娘 · 鲸鱼女仆 动态预览](../../docs/media/deepseek.webp)
 
-[演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/whale.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#whale) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip)
+[演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#deepseek) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip)
 
 ## 外观
 
@@ -32,7 +32,7 @@
 
 年轻成年女性，二十出头，音色清甜柔软，音调偏高但不尖，带一点慵懒和鼻音，语速稍慢。语气傲娇，嘴上不饶人，心里其实很温柔。日系动画配音风格，录音干净。
 
-[声音样本](https://beyondctx2009.github.io/ai-chan-live2d/audio/whale/reference.mp3)
+[声音样本](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/reference.mp3)
 
 ## 代表台词
 

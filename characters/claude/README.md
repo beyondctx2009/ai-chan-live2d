@@ -4,9 +4,9 @@
 
 > 抱着书的大小姐，彬彬有礼，偶尔失态。
 
-![Claude 娘 · 大小姐 动态预览](../../docs/media/lady.webp)
+![Claude 娘 · 大小姐 动态预览](../../docs/media/claude.webp)
 
-[演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/lady.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#lady) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
+[演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/claude.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#claude) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
 
 ## 外观
 
@@ -32,7 +32,7 @@
 
 成年女性，二十五岁左右，音调偏高，音色清亮通透、优雅，像银铃一样干净，气息平稳，咬字精准，语速舒缓。语气知性、克制有礼，像教养良好的大小姐，偶尔流露一点害羞。日系动画配音风格，录音干净。
 
-[声音样本](https://beyondctx2009.github.io/ai-chan-live2d/audio/lady/reference.mp3)
+[声音样本](https://beyondctx2009.github.io/ai-chan-live2d/audio/claude/reference.mp3)
 
 ## 代表台词
 

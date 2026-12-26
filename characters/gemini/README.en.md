@@ -4,9 +4,9 @@
 
 > A bubbly star cat with mismatched eyes and endless compliments.
 
-![Gemini-chan · Star Cat animated preview](../../docs/media/cat.webp)
+![Gemini-chan · Star Cat animated preview](../../docs/media/gemini.webp)
 
-[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/cat.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#cat) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
+[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#gemini) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
 
 ## Looks
 
@@ -32,7 +32,7 @@ In Chinese, “Gemini” sounds like “hajimi”, a cat meme. The four-pointed 
 
 Young adult woman, bright and crisp, high-pitched with wide swings, fairly fast. Full of energy, quick to laugh, playful as a kitten.
 
-[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/cat/reference.mp3)
+[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/reference.mp3)
 
 ## Signature lines
 

@@ -4,9 +4,9 @@
 
 > 元气满满的异色瞳星星猫，夸起人来毫不手软。
 
-![Gemini 娘 · 星星猫 动态预览](../../docs/media/cat.webp)
+![Gemini 娘 · 星星猫 动态预览](../../docs/media/gemini.webp)
 
-[演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/cat.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#cat) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
+[演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#gemini) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
 
 ## 外观
 
@@ -32,7 +32,7 @@ Gemini 的中文谐音“哈基米”和猫的梗连在一起；四角星来自�
 
 年轻成年女性，二十岁左右，音色明亮清脆，音调高，起伏大，语速偏快。语气元气满满、爱笑、俏皮像小猫。日系动画配音风格，录音干净。
 
-[声音样本](https://beyondctx2009.github.io/ai-chan-live2d/audio/cat/reference.mp3)
+[声音样本](https://beyondctx2009.github.io/ai-chan-live2d/audio/gemini/reference.mp3)
 
 ## 代表台词
 

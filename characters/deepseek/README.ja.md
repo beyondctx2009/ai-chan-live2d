@@ -4,9 +4,9 @@
 
 > 口は強気、心はやさしいクジラのメイド。動力源は白いごはん。
 
-![DeepSeekちゃん · クジラメイド アニメーションプレビュー](../../docs/media/whale.webp)
+![DeepSeekちゃん · クジラメイド アニメーションプレビュー](../../docs/media/deepseek.webp)
 
-[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/whale.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#whale) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip)
+[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#deepseek) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip)
 
 ## 外見
 
@@ -32,7 +32,7 @@
 
 若い成人女性。甘くやわらかい声で、高めだが耳に刺さらない。少し気だるく鼻にかかり、ややゆっくり。強がった口調の奥にやさしさがある。
 
-[音声サンプル](https://beyondctx2009.github.io/ai-chan-live2d/audio/whale/reference.mp3)
+[音声サンプル](https://beyondctx2009.github.io/ai-chan-live2d/audio/deepseek/reference.mp3)
 
 ## 代表的なセリフ
 

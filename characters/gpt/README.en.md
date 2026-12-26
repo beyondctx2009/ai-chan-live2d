@@ -4,9 +4,9 @@
 
 > A white dragon who knows a little of everything, and will always catch you.
 
-![GPT-chan · White Dragon animated preview](../../docs/media/dragon.webp)
+![GPT-chan · White Dragon animated preview](../../docs/media/gpt.webp)
 
-[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/dragon.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#dragon) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
+[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#gpt) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
 
 ## Looks
 
@@ -32,7 +32,7 @@ Likes good questions, making things clear, and people who remember to say thanks
 
 Adult woman, mid-low pitch, warm and full with a slight husky magnetism. Clear and unhurried, confident, with a smile at the end of each phrase.
 
-[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/dragon/reference.mp3)
+[Voice sample](https://beyondctx2009.github.io/ai-chan-live2d/audio/gpt/reference.mp3)
 
 ## Signature lines
 

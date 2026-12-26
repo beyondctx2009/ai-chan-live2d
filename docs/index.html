@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AI 娘 Live2D</title>
 <meta name="description" content="四位 AI 娘的 Live2D 模型、人设与配音包。Live2D models, personas and voices for VTube Studio.">
-<link rel="icon" href="media/whale-icon.webp">
+<link rel="icon" href="media/deepseek-icon.webp">
 <style>
 :root{color-scheme:light dark;--bg:#eceaf3;--card:#fff;--ink:#25212f;--dim:#625c74;--line:#d5d0e2;--c:#2f6fb3}
 @media(prefers-color-scheme:dark){:root{--bg:#17151f;--card:#211e2c;--ink:#eeebf6;--dim:#aaa3bd;--line:#38334a}}
@@ -68,7 +68,7 @@ const say = (key, file, label, line, spoken) => {
   b.onclick = () => play(b, file); return el('li', {}, b)
 }
 function draw() {
-  stop(); const want = location.hash.slice(1); girl = DATA.girls[want] ? want : 'dragon'
+  stop(); const want = location.hash.slice(1); girl = DATA.girls[want] ? want : 'gpt'
   const d = DATA.girls[girl], ui = DATA.ui[lang], t = TEXT[lang]; document.documentElement.lang = lang; document.title = `${d.name[lang]} | AI-chan Live2D`; $('title').textContent = ui.title
   $('langs').replaceChildren(...DATA.langs.map(l => { const b = el('button', { type: 'button', textContent: DATA.ui[l].lname, lang: l }); b.setAttribute('aria-pressed', l === lang); b.onclick = () => { lang = l; history.replaceState(null, '', `?lang=${l}${location.hash}`); draw() }; return b }))
   $('pick').replaceChildren(...Object.entries(DATA.girls).map(([g, x]) => { const [a, b] = x.name[lang].split(' · '), n = el('button', { type: 'button', className: 't' }, el('img', { src: `media/${g}-icon.webp`, alt: '' }), el('span', {}, el('b', { textContent: a }), el('span', { textContent: b }))); n.style.setProperty('--c', x.color); n.setAttribute('aria-pressed', g === girl); n.onclick = () => { location.hash = g }; return n }))
