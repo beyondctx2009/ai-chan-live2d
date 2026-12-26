@@ -88,19 +88,18 @@ function draw() {
   $('foot').replaceChildren(t.foot, ' ', el('a', { href: 'https://github.com/beyondctx2009/ai-chan-live2d', textContent: t.repo }))
 }
 addEventListener('hashchange', draw); draw()
-// number of stars: now, every two minutes, and when the visitor comes back to this tab
-// GitHub allows 60 requests an hour per address. After that the last number stays, and a page without a number asks shields.io
+// number of stars from shields.io (up to half an hour old): now, every five minutes, and when the visitor comes back to this tab
 const stars = $('star').appendChild(el('b', { hidden: true }))
 let asked = -1e9
 async function countStars() {
   if (document.hidden || performance.now() - asked < 1e4) return
   asked = performance.now()
-  const ask = async url => { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw r.status; return r.json() }
-  const show = n => { if (/^[\d.,]+[a-zA-Z]?$/.test(n)) { stars.textContent = n; stars.hidden = false } }
-  try { show((await ask('https://api.github.com/repos/beyondctx2009/ai-chan-live2d')).stargazers_count.toLocaleString('en')) }
-  catch { if (stars.hidden) try { show((await ask('https://img.shields.io/github/stars/beyondctx2009/ai-chan-live2d.json')).value) } catch {} }
+  try {
+    const n = (await (await fetch('https://img.shields.io/github/stars/beyondctx2009/ai-chan-live2d.json', { cache: 'no-cache' })).json()).value
+    if (/^[\d.,]+[a-zA-Z]?$/.test(n)) { stars.textContent = n; stars.hidden = false }
+  } catch {}
 }
-countStars(); setInterval(countStars, 12e4)
+countStars(); setInterval(countStars, 3e5)
 addEventListener('focus', countStars); document.addEventListener('visibilitychange', countStars)
 </script>
 </html>
