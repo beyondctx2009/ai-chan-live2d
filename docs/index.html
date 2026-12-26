@@ -13,8 +13,10 @@
 :lang(zh-CN){font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}:lang(zh-TW){font-family:"PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif}:lang(ja){font-family:"Hiragino Sans","Yu Gothic UI","Meiryo","Noto Sans CJK JP",sans-serif}:lang(en){font-family:system-ui,"Segoe UI",sans-serif}
 body{margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.7}
 main{max-width:1180px;margin:auto;padding:24px 20px 64px}
-header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
-h1{font-size:22px;line-height:1.35;margin:0;text-wrap:balance}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.star{display:inline-flex;align-items:center;gap:7px;flex:none;background:var(--ink);color:var(--bg);text-decoration:none;font-size:15px;font-weight:600;line-height:1.5;padding:5px 13px 5px 11px;border-radius:8px}.star:hover{background:color-mix(in oklab,var(--ink) 84%,var(--bg))}
+.star svg{width:18px;height:18px;fill:currentColor;flex:none}.star b{border-left:1px solid color-mix(in oklab,var(--bg) 40%,transparent);padding-left:9px;margin-left:2px;font-variant-numeric:tabular-nums}
+h1{font-size:22px;line-height:1.35;margin:0 auto 0 0;text-wrap:balance}
 a{color:var(--go,inherit);text-underline-offset:3px}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0;text-align:inherit}
 :focus-visible{outline:3px solid var(--go,var(--ink));outline-offset:2px;border-radius:6px}
@@ -39,11 +41,11 @@ ul{list-style:none;margin:0;padding:0;background:var(--card);border-radius:12px;
 .say.on i::before{border:0;width:10px;height:10px;background:#fff;margin:0}
 .say b{font-size:15px;line-height:1.35}.say small{display:block;color:var(--dim);font-size:14px}.say kbd{font:600 14px ui-monospace,Consolas,monospace;color:var(--dim);border:1px solid var(--line);border-radius:5px;padding:1px 8px}
 footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:15px}
-@media(max-width:860px){.stage{grid-template-columns:1fr}.film{position:static}.pick{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){h1{flex:1 1 0;font-size:18px}.langs{order:3;width:100%;margin-left:-10px}.stage{grid-template-columns:1fr}.film{position:static}.pick{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){main{padding:18px 14px 48px}.pick{gap:8px}.pick button{gap:8px;padding:6px}.pick img{width:48px;height:48px}.pick b{font-size:15px}.pick span span{font-size:13px}.say{grid-template-columns:32px 1fr auto;gap:2px 10px}.say i{grid-row:1/3}.say kbd{grid-area:1/3}.say span{grid-area:2/2/3/4}dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}}
 </style>
 <main>
-<header><h1 id="title"></h1><div class="langs" id="langs"></div></header>
+<header><h1 id="title"></h1><div class="langs" id="langs"></div><a class="star" id="star" href="https://github.com/beyondctx2009/ai-chan-live2d" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg><span></span></a></header>
 <nav class="pick" id="pick"></nav>
 <section class="stage t" id="stage"></section>
 <footer id="foot"></footer>
@@ -52,10 +54,10 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:v
 <script>
 const $ = id => document.getElementById(id), el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n }
 const TEXT = {
-  'zh-CN': { moves: '动作台词', extra: '其他台词（只有声音）', hint: '在 VTube Studio 里按 Shift + Alt + 右边的字母，就会做动作并说这句话。', speak: '配音语言', zh: '中文', en: '英文', ja: '日文', takes: '声音样本与备选', takesHint: '同一句台词，不同的声音。她的全部台词用的是“目前使用”。', now: '目前使用', spare: '备选', foot: '角色插画：ZipZipPipe。鲸鱼原型：上善无形的溟月。配音为 AI 合成语音（Qwen3-TTS）。同人作品，非商用，与 OpenAI、DeepSeek、Google、Anthropic 无关。', repo: 'GitHub 仓库与授权说明' },
-  'zh-TW': { moves: '動作台詞', extra: '其他台詞（只有聲音）', hint: '在 VTube Studio 裡按 Shift + Alt + 右邊的字母，就會做動作並說這句話。', speak: '配音語言', zh: '中文', en: '英文', ja: '日文', takes: '聲音樣本與備選', takesHint: '同一句台詞，不同的聲音。她的全部台詞用的是「目前使用」。', now: '目前使用', spare: '備選', foot: '角色插畫：ZipZipPipe。鯨魚原型：上善无形的溟月。配音為 AI 合成語音（Qwen3-TTS）。同人作品，非商用，與 OpenAI、DeepSeek、Google、Anthropic 無關。', repo: 'GitHub 倉庫與授權說明' },
-  en: { moves: 'Lines with a motion', extra: 'More lines (voice only)', hint: 'In VTube Studio, press Shift + Alt + the letter on the right to play the motion with its line.', speak: 'Voice language', zh: 'Chinese', en: 'English', ja: 'Japanese', takes: 'Voice sample and alternatives', takesHint: 'The same sentence in different voices. All her lines use the current one.', now: 'Current', spare: 'Alternative', foot: 'Character illustrations by ZipZipPipe. The whale is based on 溟月 by 上善无形. Voices are AI-generated (Qwen3-TTS). Noncommercial fan work, not affiliated with OpenAI, DeepSeek, Google or Anthropic.', repo: 'GitHub repository and license' },
-  ja: { moves: 'モーションつきのセリフ', extra: 'その他のセリフ（音声のみ）', hint: 'VTube Studio で Shift + Alt + 右の文字を押すと、モーションとセリフを再生します。', speak: 'ボイスの言語', zh: '中国語', en: '英語', ja: '日本語', takes: '音声サンプルと別案', takesHint: '同じセリフを違う声で収録したものです。全セリフには「採用中」の声を使っています。', now: '採用中', spare: '別案', foot: 'キャラクターイラスト：ZipZipPipe。クジラの原型：上善无形「溟月」。ボイスは AI 合成音声（Qwen3-TTS）です。非商用の二次創作で、OpenAI、DeepSeek、Google、Anthropic とは関係ありません。', repo: 'GitHub リポジトリとライセンス' }
+  'zh-CN': { moves: '动作台词', extra: '其他台词（只有声音）', hint: '在 VTube Studio 里按 Shift + Alt + 右边的字母，就会做动作并说这句话。', speak: '配音语言', zh: '中文', en: '英文', ja: '日文', takes: '声音样本与备选', takesHint: '同一句台词，不同的声音。她的全部台词用的是“目前使用”。', now: '目前使用', spare: '备选', foot: '角色插画：ZipZipPipe。鲸鱼原型：上善无形的溟月。配音为 AI 合成语音（Qwen3-TTS）。同人作品，非商用，与 OpenAI、DeepSeek、Google、Anthropic 无关。', repo: 'GitHub 仓库与授权说明', star: '点个 Star' },
+  'zh-TW': { moves: '動作台詞', extra: '其他台詞（只有聲音）', hint: '在 VTube Studio 裡按 Shift + Alt + 右邊的字母，就會做動作並說這句話。', speak: '配音語言', zh: '中文', en: '英文', ja: '日文', takes: '聲音樣本與備選', takesHint: '同一句台詞，不同的聲音。她的全部台詞用的是「目前使用」。', now: '目前使用', spare: '備選', foot: '角色插畫：ZipZipPipe。鯨魚原型：上善无形的溟月。配音為 AI 合成語音（Qwen3-TTS）。同人作品，非商用，與 OpenAI、DeepSeek、Google、Anthropic 無關。', repo: 'GitHub 倉庫與授權說明', star: '按個 Star' },
+  en: { moves: 'Lines with a motion', extra: 'More lines (voice only)', hint: 'In VTube Studio, press Shift + Alt + the letter on the right to play the motion with its line.', speak: 'Voice language', zh: 'Chinese', en: 'English', ja: 'Japanese', takes: 'Voice sample and alternatives', takesHint: 'The same sentence in different voices. All her lines use the current one.', now: 'Current', spare: 'Alternative', foot: 'Character illustrations by ZipZipPipe. The whale is based on 溟月 by 上善无形. Voices are AI-generated (Qwen3-TTS). Noncommercial fan work, not affiliated with OpenAI, DeepSeek, Google or Anthropic.', repo: 'GitHub repository and license', star: 'Star' },
+  ja: { moves: 'モーションつきのセリフ', extra: 'その他のセリフ（音声のみ）', hint: 'VTube Studio で Shift + Alt + 右の文字を押すと、モーションとセリフを再生します。', speak: 'ボイスの言語', zh: '中国語', en: '英語', ja: '日本語', takes: '音声サンプルと別案', takesHint: '同じセリフを違う声で収録したものです。全セリフには「採用中」の声を使っています。', now: '採用中', spare: '別案', foot: 'キャラクターイラスト：ZipZipPipe。クジラの原型：上善无形「溟月」。ボイスは AI 合成音声（Qwen3-TTS）です。非商用の二次創作で、OpenAI、DeepSeek、Google、Anthropic とは関係ありません。', repo: 'GitHub リポジトリとライセンス', star: 'Star する' }
 }
 const guess = () => { const l = (navigator.language || '').toLowerCase(); return l.startsWith('ja') ? 'ja' : /^zh-(tw|hk|mo|hant)/.test(l) ? 'zh-TW' : l.startsWith('zh') ? 'zh-CN' : 'en' }
 let lang = new URLSearchParams(location.search).get('lang'); if (!DATA.langs.includes(lang)) lang = guess()
@@ -72,7 +74,7 @@ const say = (key, file, label, line, spoken) => {
 }
 function draw() {
   stop(); const want = location.hash.slice(1); girl = DATA.girls[want] ? want : 'gpt'
-  const d = DATA.girls[girl], ui = DATA.ui[lang], t = TEXT[lang]; document.documentElement.lang = lang; document.title = `${d.name[lang]} | AI-chan Live2D`; $('title').textContent = ui.title
+  const d = DATA.girls[girl], ui = DATA.ui[lang], t = TEXT[lang]; document.documentElement.lang = lang; document.title = `${d.name[lang]} | AI-chan Live2D`; $('title').textContent = ui.title; $('star').querySelector('span').textContent = t.star
   $('langs').replaceChildren(...DATA.langs.map(l => { const b = el('button', { type: 'button', textContent: DATA.ui[l].lname, lang: l }); b.setAttribute('aria-pressed', l === lang); b.onclick = () => { lang = l; voice = DATA.voice[l]; history.replaceState(null, '', `?lang=${l}${location.hash}`); draw() }; return b }))
   $('pick').replaceChildren(...Object.entries(DATA.girls).map(([g, x]) => { const [a, b] = x.name[lang].split(' · '), n = el('button', { type: 'button', className: 't' }, el('img', { src: `media/${g}-icon.webp`, alt: '' }), el('span', {}, el('b', { textContent: a }), el('span', { textContent: b }))); n.style.setProperty('--c', x.color); n.setAttribute('aria-pressed', g === girl); n.onclick = () => { location.hash = g }; return n }))
   const reel = `${girl}-${heard()}`, old = document.querySelector('video'), film = old && shown === reel ? old : el('video', { controls: true, preload: 'metadata', playsInline: true, src: `media/${reel}.mp4#t=1` }); film.onplay = stop; shown = reel
@@ -86,5 +88,7 @@ function draw() {
   $('foot').replaceChildren(t.foot, ' ', el('a', { href: 'https://github.com/beyondctx2009/ai-chan-live2d', textContent: t.repo }))
 }
 addEventListener('hashchange', draw); draw()
+// number of stars, only when GitHub answers
+fetch('https://api.github.com/repos/beyondctx2009/ai-chan-live2d').then(r => r.ok ? r.json() : {}).then(r => { if (r.stargazers_count > 0) $('star').append(el('b', { textContent: r.stargazers_count.toLocaleString('en') })) }).catch(() => {})
 </script>
 </html>
