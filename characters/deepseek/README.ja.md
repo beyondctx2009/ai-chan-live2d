@@ -6,7 +6,7 @@
 
 ![DeepSeekちゃん · クジラメイド アニメーションプレビュー](../../docs/media/deepseek.webp)
 
-[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek-ja.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#deepseek) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip)
+[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek-ja.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#deepseek) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.2.zip)
 
 ## 外見
 

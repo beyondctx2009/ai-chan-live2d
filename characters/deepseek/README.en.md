@@ -6,7 +6,7 @@
 
 ![DeepSeek-chan · Whale Maid animated preview](../../docs/media/deepseek.webp)
 
-[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek-en.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#deepseek) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip)
+[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek-en.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#deepseek) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.2.zip)
 
 ## Looks
 

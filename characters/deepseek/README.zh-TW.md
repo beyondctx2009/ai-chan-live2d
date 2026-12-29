@@ -6,7 +6,7 @@
 
 ![DeepSeek 娘 · 鯨魚女僕 動態預覽](../../docs/media/deepseek.webp)
 
-[示範影片](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek-zh-TW.mp4) · [試聽](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-TW#deepseek) · [下載模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.1.1.zip)
+[示範影片](https://beyondctx2009.github.io/ai-chan-live2d/media/deepseek-zh-TW.mp4) · [試聽](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-TW#deepseek) · [下載模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/DeepSeek-WhaleMaidV2-v3.2.zip)
 
 ## 外觀
 

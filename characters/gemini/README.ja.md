@@ -6,7 +6,7 @@
 
 ![Geminiちゃん · 星ねこ アニメーションプレビュー](../../docs/media/gemini.webp)
 
-[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini-ja.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#gemini) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
+[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini-ja.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#gemini) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.2.zip)
 
 ## 外見
 

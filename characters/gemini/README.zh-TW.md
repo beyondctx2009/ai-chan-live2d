@@ -6,7 +6,7 @@
 
 ![Gemini 娘 · 星星貓 動態預覽](../../docs/media/gemini.webp)
 
-[示範影片](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini-zh-TW.mp4) · [試聽](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-TW#gemini) · [下載模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
+[示範影片](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini-zh-TW.mp4) · [試聽](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-TW#gemini) · [下載模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.2.zip)
 
 ## 外觀
 

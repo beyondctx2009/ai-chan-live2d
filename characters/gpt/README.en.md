@@ -6,7 +6,7 @@
 
 ![GPT-chan · White Dragon animated preview](../../docs/media/gpt.webp)
 
-[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt-en.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#gpt) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
+[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt-en.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#gpt) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.8.zip)
 
 ## Looks
 

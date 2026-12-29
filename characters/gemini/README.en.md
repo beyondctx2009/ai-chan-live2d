@@ -6,7 +6,7 @@
 
 ![Gemini-chan · Star Cat animated preview](../../docs/media/gemini.webp)
 
-[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini-en.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#gemini) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.1.zip)
+[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/gemini-en.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#gemini) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Gemini-StarCatV23-v3.2.zip)
 
 ## Looks
 

@@ -6,7 +6,7 @@
 
 ![GPT 娘 · 白龙 动态预览](../../docs/media/gpt.webp)
 
-[演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt-zh-CN.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#gpt) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
+[演示视频](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt-zh-CN.mp4) · [试听](https://beyondctx2009.github.io/ai-chan-live2d/?lang=zh-CN#gpt) · [下载模型](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.8.zip)
 
 ## 外观
 

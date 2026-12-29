@@ -6,7 +6,7 @@
 
 ![Claudeちゃん · お嬢様 アニメーションプレビュー](../../docs/media/claude.webp)
 
-[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/claude-ja.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#claude) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
+[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/claude-ja.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#claude) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.2.zip)
 
 ## 外見
 

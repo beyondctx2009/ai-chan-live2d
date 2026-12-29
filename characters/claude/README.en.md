@@ -6,7 +6,7 @@
 
 ![Claude-chan · The Lady animated preview](../../docs/media/claude.webp)
 
-[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/claude-en.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#claude) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.1.zip)
+[Demo film](https://beyondctx2009.github.io/ai-chan-live2d/media/claude-en.mp4) · [Voices](https://beyondctx2009.github.io/ai-chan-live2d/?lang=en#claude) · [Download model](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/Claude-LadyClaudeV23-v3.2.zip)
 
 ## Looks
 

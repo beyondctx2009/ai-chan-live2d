@@ -6,7 +6,7 @@
 
 ![GPTちゃん · 白龍 アニメーションプレビュー](../../docs/media/gpt.webp)
 
-[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt-ja.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#gpt) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.7.zip)
+[デモ動画](https://beyondctx2009.github.io/ai-chan-live2d/media/gpt-ja.mp4) · [試聴](https://beyondctx2009.github.io/ai-chan-live2d/?lang=ja#gpt) · [モデルをダウンロード](https://github.com/beyondctx2009/ai-chan-live2d/releases/latest/download/GPT-WhiteDragonPearl-v3.8.zip)
 
 ## 外見
 
